@@ -1,0 +1,34 @@
+[
+  {
+    "id": "cable-01",
+    "name": "Braided USB-C Charging Cable",
+    "category": "Cables & Connectivity",
+    "price": "Retail & Wholesale Available",
+    "desc": "Durable cable for everyday charging and data syncing across phones, tablets, and laptops.",
+    "photo": "images/usb-c-cable.jpg"
+  },
+  {
+    "id": "hub-01",
+    "name": "Multi-Port USB Hub",
+    "category": "USB Hubs & Adapters",
+    "price": "Retail & Wholesale Available",
+    "desc": "Compact port expander for connecting flash drives, mice, keyboards, and everyday accessories.",
+    "photo": "images/usb-hub.jpg"
+  },
+  {
+    "id": "power-01",
+    "name": "Portable Power Bank",
+    "category": "Charging & Power",
+    "price": "Retail & Wholesale Available",
+    "desc": "Practical backup battery designed for commuting, travel, and daily device charging.",
+    "photo": "images/power-bank.jpg"
+  },
+  {
+    "id": "audio-01",
+    "name": "Everyday Earbuds",
+    "category": "Audio & Everyday Essentials",
+    "price": "Retail & Wholesale Available",
+    "desc": "Lightweight audio accessories suited for daily calls, media playback, and desk setups.",
+    "photo": "images/earbuds.jpg"
+  }
+]
