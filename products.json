@@ -13,10 +13,10 @@
       "cover": "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
     },
     {
-      "slug": "wireless-earphones",
-      "name": "Wireless Earphones",
-      "desc": "Wireless earphones for cable-free daily listening.",
-      "cover": "images/Gemini_Generated_Image_r641myr641myr641.jpeg"
+      "slug": "over-ear-wireless-headphones",
+      "name": "Over-Ear Wireless Headphones",
+      "desc": "Over-ear wireless headphones with cushioned ear cups for daily comfort.",
+      "cover": "images/Gemini_Generated_Image_r641myr641myr641_2.jpeg"
     },
     {
       "slug": "usb-hubs",
@@ -31,10 +31,16 @@
       "cover": "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
     },
     {
-      "slug": "charging-power",
-      "name": "Charging & Power",
-      "desc": "Power banks and wall chargers for everyday charging needs.",
-      "cover": "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1.jpeg"
+      "slug": "power-banks",
+      "name": "Power Banks",
+      "desc": "Portable power banks for everyday charging on the go.",
+      "cover": "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1_2.jpeg"
+    },
+    {
+      "slug": "wall-chargers",
+      "name": "Wall Chargers",
+      "desc": "Wall chargers for everyday device charging.",
+      "cover": "images/Gemini_Generated_Image_yn7c7yyn7c7yyn7c.jpeg"
     },
     {
       "slug": "phone-cases",
@@ -73,12 +79,12 @@
       "photo": "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
     },
     {
-      "sku": "WL-01",
-      "category": "wireless-earphones",
-      "name": "Wireless Headphones",
+      "sku": "OEW-01",
+      "category": "over-ear-wireless-headphones",
+      "name": "Over-Ear Wireless Headphones",
       "price": "Retail & Wholesale Available",
-      "desc": "Wireless headphones with cushioned ear cups for comfort.",
-      "photo": "images/Gemini_Generated_Image_r641myr641myr641.jpeg"
+      "desc": "Wireless over-ear headphones with cushioned ear cups for comfort.",
+      "photo": "images/Gemini_Generated_Image_r641myr641myr641_2.jpeg"
     },
     {
       "sku": "HB-01",
@@ -97,16 +103,16 @@
       "photo": "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
     },
     {
-      "sku": "CP-01",
-      "category": "charging-power",
+      "sku": "PB-01",
+      "category": "power-banks",
       "name": "Digital Display Power Bank",
       "price": "Retail & Wholesale Available",
       "desc": "Portable power bank with digital percentage display and dual outputs.",
-      "photo": "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1.jpeg"
+      "photo": "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1_2.jpeg"
     },
     {
-      "sku": "CP-02",
-      "category": "charging-power",
+      "sku": "WC-01",
+      "category": "wall-chargers",
       "name": "Multi-Port Wall Charger",
       "price": "Retail & Wholesale Available",
       "desc": "Compact wall charger with multiple ports for daily charging.",
