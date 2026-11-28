@@ -31,7 +31,6 @@
       backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
     }
     .nav { min-height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    /* 放大了导航栏公司名称 */
     .wordmark { font-size: clamp(21px, 2.5vw, 25px); font-weight: 780; letter-spacing: -.6px; white-space: nowrap; color: var(--ink); }
     .nav-links { display: flex; align-items: center; gap: 30px; font-size: 13px; color: #536057; }
     .nav-links a:hover, .footer-links a:hover { color: var(--green); }
@@ -39,7 +38,6 @@
     .menu-btn { display: none; border: 1px solid var(--line); background: white; border-radius: 5px; padding: 8px 11px; color: var(--ink); }
     .hero { padding: 104px 0 98px; background: linear-gradient(180deg, #fff 0%, #fbfcfa 100%); }
     .eyebrow { color: var(--green); font-size: 11px; font-weight: 750; letter-spacing: 2px; text-transform: uppercase; }
-    /* 缩小了主标语字号 */
     h1 { max-width: 720px; margin: 16px 0 20px; font-size: clamp(32px, 4.4vw, 48px); line-height: 1.15; letter-spacing: -1.8px; font-weight: 720; }
     h1 span { color: var(--green); }
     .hero-copy { max-width: 650px; color: var(--muted); font-size: 16px; line-height: 1.8; }
@@ -49,17 +47,46 @@
     .btn.primary:hover, .nav-cta:hover { background: var(--green-dark); }
     .btn.secondary { color: var(--green-dark); background: white; }
     section { padding: 82px 0; }
-    .section-head { max-width: 650px; margin-bottom: 34px; }
+    .section-head { max-width: 650px; margin-bottom: 38px; }
     h2 { margin: 8px 0 12px; font-size: clamp(29px, 4vw, 42px); line-height: 1.2; letter-spacing: -1.5px; }
     .section-copy { color: var(--muted); margin: 0; }
     .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 70px; align-items: start; }
     .about-note { background: var(--pale); padding: 30px; border-radius: 7px; }
     .about-note strong { display: block; font-size: 18px; margin-bottom: 8px; }
     .about-note p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    /* 产品品类网格样式 */
     .products { background: #fafbf9; }
-    .empty-catalog { border: 1px dashed #cbd5cb; border-radius: 7px; padding: 55px 24px; text-align: center; background: white; }
-    .empty-catalog h3 { margin: 0 0 8px; font-size: 19px; }
-    .empty-catalog p { margin: 0; color: var(--muted); font-size: 14px; }
+    .category-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .category-card {
+      background: white; border: 1px solid var(--line); border-radius: 8px; padding: 28px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .category-card:hover { border-color: #b8cdbd; transform: translateY(-2px); }
+    .category-tag {
+      display: inline-block; align-self: flex-start; font-size: 11px; font-weight: 700;
+      color: var(--green); background: var(--pale); padding: 4px 10px; border-radius: 4px;
+      letter-spacing: .5px; text-transform: uppercase; margin-bottom: 14px;
+    }
+    .category-card h3 { margin: 0 0 10px; font-size: 20px; letter-spacing: -.4px; }
+    .category-card p { margin: 0 0 16px; color: var(--muted); font-size: 14px; line-height: 1.65; }
+    .category-items { list-style: none; padding: 0; margin: 0 0 22px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .category-items li {
+      font-size: 12px; color: #536057; background: #f6f8f6; border: 1px solid var(--line);
+      padding: 4px 10px; border-radius: 4px;
+    }
+    .card-link {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 650;
+      color: var(--green); margin-top: auto;
+    }
+    .card-link:hover { color: var(--green-dark); }
+    .catalog-footer-note {
+      margin-top: 26px; padding: 18px 22px; background: white; border: 1px solid var(--line);
+      border-radius: 7px; display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 14px; font-size: 14px; color: var(--muted);
+    }
+
     .wholesale-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 55px; align-items: center; }
     .wholesale-panel { background: var(--pale); padding: 36px; border-radius: 7px; }
     .wholesale-panel ul { padding-left: 19px; margin: 16px 0 0; color: #536057; font-size: 14px; }
@@ -92,7 +119,7 @@
       h1 { letter-spacing: -1.2px; }
       .hero-copy { font-size: 15px; }
       section { padding: 64px 0; }
-      .about-grid, .wholesale-grid, .contact-grid { grid-template-columns: 1fr; gap: 26px; }
+      .about-grid, .category-grid, .wholesale-grid, .contact-grid { grid-template-columns: 1fr; gap: 22px; }
       .footer-row { align-items: flex-start; flex-direction: column; }
     }
   </style>
@@ -144,15 +171,75 @@
       <div class="wrap">
         <div class="section-head">
           <div class="eyebrow">Products &amp; Accessories</div>
-          <h2>Explore our product range.</h2>
-          <p class="section-copy">Our online catalog is being prepared. Please contact us if you are looking for a particular product or would like information about availability.</p>
+          <h2>Core product categories.</h2>
+          <p class="section-copy">We focus on reliable, everyday electronic accessories and practical consumer items for individual use, retail resale, and workplace supply.</p>
         </div>
-        <div class="empty-catalog">
-          <h3>Product catalog coming soon</h3>
-          <p>For current product information, availability, and pricing, please get in touch with our team.</p>
-          <div class="actions" style="justify-content:center;margin-top:22px">
-            <a class="btn primary" href="#contact">Ask About Products</a>
-          </div>
+
+        <div class="category-grid">
+          <article class="category-card">
+            <div>
+              <span class="category-tag">Category 01</span>
+              <h3>Cables &amp; Connectivity</h3>
+              <p>Durable charging and data transfer cables built for daily home, office, and mobile device setups.</p>
+              <ul class="category-items">
+                <li>USB-C Cables</li>
+                <li>Fast-Charging Cords</li>
+                <li>Data Sync Cables</li>
+                <li>Display &amp; AV Cables</li>
+              </ul>
+            </div>
+            <a class="card-link" href="#contact" data-inquiry="Cables & Connectivity">Inquire About Specs &amp; Availability →</a>
+          </article>
+
+          <article class="category-card">
+            <div>
+              <span class="category-tag">Category 02</span>
+              <h3>USB Hubs &amp; Adapters</h3>
+              <p>Compact expansion accessories that connect laptops, tablets, and desktops to peripherals and storage.</p>
+              <ul class="category-items">
+                <li>Multi-Port USB Hubs</li>
+                <li>USB-C Adapters</li>
+                <li>Card Readers</li>
+                <li>Desktop Expanders</li>
+              </ul>
+            </div>
+            <a class="card-link" href="#contact" data-inquiry="USB Hubs & Adapters">Inquire About Specs &amp; Availability →</a>
+          </article>
+
+          <article class="category-card">
+            <div>
+              <span class="category-tag">Category 03</span>
+              <h3>Charging &amp; Power</h3>
+              <p>Practical power solutions for keeping phones, tablets, and small electronics charged at home or on the go.</p>
+              <ul class="category-items">
+                <li>Wall Chargers</li>
+                <li>Portable Power Banks</li>
+                <li>Multi-Device Charging</li>
+                <li>Travel Power Kits</li>
+              </ul>
+            </div>
+            <a class="card-link" href="#contact" data-inquiry="Charging & Power">Inquire About Specs &amp; Availability →</a>
+          </article>
+
+          <article class="category-card">
+            <div>
+              <span class="category-tag">Category 04</span>
+              <h3>Audio &amp; Everyday Essentials</h3>
+              <p>Functional personal audio and workspace accessories selected for straightforward everyday convenience.</p>
+              <ul class="category-items">
+                <li>Wired &amp; Wireless Earbuds</li>
+                <li>Phone &amp; Tablet Stands</li>
+                <li>Desk Accessories</li>
+                <li>Everyday Utility Items</li>
+              </ul>
+            </div>
+            <a class="card-link" href="#contact" data-inquiry="Audio & Everyday Essentials">Inquire About Specs &amp; Availability →</a>
+          </article>
+        </div>
+
+        <div class="catalog-footer-note">
+          <span>Looking for a specific model, bulk pricing, or our latest product sheet?</span>
+          <a class="btn secondary" href="#contact" data-inquiry="Full Product Sheet / Pricing">Request Product List</a>
         </div>
       </div>
     </section>
@@ -219,6 +306,8 @@
     const BUSINESS_EMAIL = "";
     const menuBtn = document.getElementById("menuBtn");
     const navLinks = document.getElementById("navLinks");
+    const messageField = document.getElementById("message");
+
     menuBtn.addEventListener("click", () => {
       const isOpen = navLinks.classList.toggle("open");
       menuBtn.setAttribute("aria-expanded", String(isOpen));
@@ -227,6 +316,18 @@
       navLinks.classList.remove("open");
       menuBtn.setAttribute("aria-expanded", "false");
     }));
+
+    // 点击具体品类询价按钮时，自动预填留言内容
+    document.querySelectorAll("[data-inquiry]").forEach(link => {
+      link.addEventListener("click", () => {
+        const topic = link.getAttribute("data-inquiry");
+        if (topic && !messageField.value.trim()) {
+          messageField.value = "Hi, I would like more information regarding: " + topic + ".\n";
+        }
+        setTimeout(() => messageField.focus(), 350);
+      });
+    });
+
     document.getElementById("year").textContent = new Date().getFullYear();
     document.getElementById("contactForm").addEventListener("submit", event => {
       event.preventDefault();
