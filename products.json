@@ -1,34 +1,70 @@
-[
-  {
-    "id": "cable-01",
-    "name": "Braided USB-C Charging Cable",
-    "category": "Cables & Connectivity",
-    "price": "Retail & Wholesale Available",
-    "desc": "Durable cable for everyday charging and data syncing across phones, tablets, and laptops.",
-    "photo": "images/usb-c-cable.jpg"
-  },
-  {
-    "id": "hub-01",
-    "name": "Multi-Port USB Hub",
-    "category": "USB Hubs & Adapters",
-    "price": "Retail & Wholesale Available",
-    "desc": "Compact port expander for connecting flash drives, mice, keyboards, and everyday accessories.",
-    "photo": "images/usb-hub.jpg"
-  },
-  {
-    "id": "power-01",
-    "name": "Portable Power Bank",
-    "category": "Charging & Power",
-    "price": "Retail & Wholesale Available",
-    "desc": "Practical backup battery designed for commuting, travel, and daily device charging.",
-    "photo": "images/power-bank.jpg"
-  },
-  {
-    "id": "audio-01",
-    "name": "Everyday Earbuds",
-    "category": "Audio & Everyday Essentials",
-    "price": "Retail & Wholesale Available",
-    "desc": "Lightweight audio accessories suited for daily calls, media playback, and desk setups.",
-    "photo": "images/earbuds.jpg"
-  }
-]
+{
+  "categories": [
+    {
+      "slug": "earbuds",
+      "name": "Earbuds & Audio",
+      "desc": "Wired and wireless earbuds, headsets, and everyday personal audio accessories.",
+      "cover": "images/earbuds-cover.jpg"
+    },
+    {
+      "slug": "cables",
+      "name": "Cables & Connectivity",
+      "desc": "USB-C, Lightning, fast-charging, and data transfer cables for daily use.",
+      "cover": "images/cables-cover.jpg"
+    },
+    {
+      "slug": "hubs",
+      "name": "USB Hubs & Adapters",
+      "desc": "Multi-port USB hubs, card readers, and compact adapters for laptops and desktops.",
+      "cover": "images/hubs-cover.jpg"
+    },
+    {
+      "slug": "power",
+      "name": "Charging & Power",
+      "desc": "Wall chargers, portable power banks, and everyday charging essentials.",
+      "cover": "images/power-cover.jpg"
+    }
+  ],
+  "products": [
+    {
+      "sku": "EB-101",
+      "category": "earbuds",
+      "name": "Wireless Bluetooth Earbuds",
+      "price": "Retail & Wholesale Available",
+      "desc": "Compact wireless earbuds with charging case for daily commuting, calls, and media.",
+      "photo": "images/earbuds-01.jpg"
+    },
+    {
+      "sku": "EB-102",
+      "category": "earbuds",
+      "name": "USB-C Wired Earphones with Mic",
+      "price": "Retail & Wholesale Available",
+      "desc": "Plug-and-play wired earphones with inline microphone and volume control.",
+      "photo": "images/earbuds-02.jpg"
+    },
+    {
+      "sku": "CB-201",
+      "category": "cables",
+      "name": "Braided USB-C Fast Charging Cable (6ft)",
+      "price": "Retail & Wholesale Available",
+      "desc": "Reinforced daily charging and data sync cable for phones, tablets, and laptops.",
+      "photo": "images/cable-01.jpg"
+    },
+    {
+      "sku": "HB-301",
+      "category": "hubs",
+      "name": "4-Port USB 3.0 Hub",
+      "price": "Retail & Wholesale Available",
+      "desc": "Slim port expander for flash drives, mice, keyboards, and office peripherals.",
+      "photo": "images/hub-01.jpg"
+    },
+    {
+      "sku": "PW-401",
+      "category": "power",
+      "name": "10,000mAh Slim Portable Power Bank",
+      "price": "Retail & Wholesale Available",
+      "desc": "Lightweight backup power bank with dual output ports for everyday carry.",
+      "photo": "images/power-01.jpg"
+    }
+  ]
+}
