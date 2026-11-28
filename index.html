@@ -42,50 +42,60 @@
     h1 span { color: var(--green); }
     .hero-copy { max-width: 650px; color: var(--muted); font-size: 16px; line-height: 1.8; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 13px 21px; border-radius: 5px; font-size: 13px; font-weight: 650; border: 1px solid var(--green); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 18px; border-radius: 5px; font-size: 13px; font-weight: 650; border: 1px solid var(--green); cursor: pointer; background: white; color: var(--green-dark); }
     .btn.primary { color: white; background: var(--green); }
     .btn.primary:hover, .nav-cta:hover { background: var(--green-dark); }
-    .btn.secondary { color: var(--green-dark); background: white; }
+    .btn.secondary:hover { background: var(--pale); }
     section { padding: 82px 0; }
-    .section-head { max-width: 650px; margin-bottom: 38px; }
-    h2 { margin: 8px 0 12px; font-size: clamp(29px, 4vw, 42px); line-height: 1.2; letter-spacing: -1.5px; }
+    .section-head { max-width: 650px; margin-bottom: 28px; }
+    h2 { margin: 8px 0 10px; font-size: clamp(29px, 4vw, 42px); line-height: 1.2; letter-spacing: -1.5px; }
     .section-copy { color: var(--muted); margin: 0; }
     .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 70px; align-items: start; }
     .about-note { background: var(--pale); padding: 30px; border-radius: 7px; }
     .about-note strong { display: block; font-size: 18px; margin-bottom: 8px; }
     .about-note p { margin: 0; color: var(--muted); font-size: 14px; }
 
-    /* 产品品类网格样式 */
+    /* 产品目录样式 */
     .products { background: #fafbf9; }
-    .category-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
-    .category-card {
-      background: white; border: 1px solid var(--line); border-radius: 8px; padding: 28px;
-      display: flex; flex-direction: column; justify-content: space-between;
-      transition: border-color .2s ease, transform .2s ease;
+    .filter-group { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .filter-btn {
+      border: 1px solid var(--line); background: white; color: #536057;
+      padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 600; cursor: pointer;
     }
-    .category-card:hover { border-color: #b8cdbd; transform: translateY(-2px); }
-    .category-tag {
-      display: inline-block; align-self: flex-start; font-size: 11px; font-weight: 700;
-      color: var(--green); background: var(--pale); padding: 4px 10px; border-radius: 4px;
-      letter-spacing: .5px; text-transform: uppercase; margin-bottom: 14px;
+    .filter-btn.active { background: var(--green); border-color: var(--green); color: white; }
+
+    .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .product-card {
+      background: white; border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+      display: flex; flex-direction: column; transition: border-color .2s ease, transform .2s ease;
     }
-    .category-card h3 { margin: 0 0 10px; font-size: 20px; letter-spacing: -.4px; }
-    .category-card p { margin: 0 0 16px; color: var(--muted); font-size: 14px; line-height: 1.65; }
-    .category-items { list-style: none; padding: 0; margin: 0 0 22px; display: flex; flex-wrap: wrap; gap: 8px; }
-    .category-items li {
-      font-size: 12px; color: #536057; background: #f6f8f6; border: 1px solid var(--line);
-      padding: 4px 10px; border-radius: 4px;
+    .product-card:hover { border-color: #b8cdbd; transform: translateY(-2px); }
+    .product-img-wrap {
+      aspect-ratio: 4 / 3; background: var(--pale); overflow: hidden;
+      display: flex; align-items: center; justify-content: center;
     }
-    .card-link {
-      display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 650;
-      color: var(--green); margin-top: auto;
+    .product-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .no-photo { color: var(--muted); font-size: 12px; font-weight: 600; }
+    .product-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
+    .product-cat {
+      font-size: 11px; font-weight: 700; color: var(--green); text-transform: uppercase;
+      letter-spacing: .6px; margin-bottom: 6px;
     }
+    .product-title { margin: 0 0 8px; font-size: 18px; line-height: 1.3; }
+    .product-desc { margin: 0 0 14px; color: var(--muted); font-size: 13.5px; line-height: 1.6; }
+    .product-price { font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 16px; }
+    .product-foot {
+      margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .card-link { font-size: 13px; font-weight: 650; color: var(--green); }
     .card-link:hover { color: var(--green-dark); }
-    .catalog-footer-note {
-      margin-top: 26px; padding: 18px 22px; background: white; border: 1px solid var(--line);
-      border-radius: 7px; display: flex; align-items: center; justify-content: space-between;
-      flex-wrap: wrap; gap: 14px; font-size: 14px; color: var(--muted);
+    .empty-catalog {
+      border: 1px dashed #cbd5cb; border-radius: 8px; padding: 48px 24px;
+      text-align: center; background: white;
     }
+    .empty-catalog h3 { margin: 0 0 8px; font-size: 18px; }
+    .empty-catalog p { margin: 0; color: var(--muted); font-size: 14px; }
 
     .wholesale-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 55px; align-items: center; }
     .wholesale-panel { background: var(--pale); padding: 36px; border-radius: 7px; }
@@ -101,13 +111,17 @@
     }
     .contact-card textarea { min-height: 112px; resize: vertical; }
     .contact-card input:focus, .contact-card textarea:focus { outline: 2px solid #b8cdbd; border-color: var(--green); }
-    .contact-card button { margin-top: 18px; cursor: pointer; }
+    .contact-card button { margin-top: 18px; }
     .form-note { color: var(--muted); font-size: 11px; margin: 12px 0 0; }
     footer { padding: 32px 0; border-top: 1px solid var(--line); }
     .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .footer-wordmark { font-size: 19px; font-weight: 750; letter-spacing: -.45px; }
     .footer-small { color: var(--muted); font-size: 11px; }
     .footer-links { display: flex; gap: 20px; color: #536057; font-size: 12px; }
+
+    @media (max-width: 960px) {
+      .product-grid { grid-template-columns: repeat(2, 1fr); }
+    }
     @media (max-width: 760px) {
       .wrap { width: min(100% - 36px, var(--max)); }
       .nav { min-height: 68px; }
@@ -119,7 +133,7 @@
       h1 { letter-spacing: -1.2px; }
       .hero-copy { font-size: 15px; }
       section { padding: 64px 0; }
-      .about-grid, .category-grid, .wholesale-grid, .contact-grid { grid-template-columns: 1fr; gap: 22px; }
+      .about-grid, .product-grid, .wholesale-grid, .contact-grid { grid-template-columns: 1fr; gap: 20px; }
       .footer-row { align-items: flex-start; flex-direction: column; }
     }
   </style>
@@ -170,76 +184,24 @@
     <section class="products" id="products">
       <div class="wrap">
         <div class="section-head">
-          <div class="eyebrow">Products &amp; Accessories</div>
-          <h2>Core product categories.</h2>
-          <p class="section-copy">We focus on reliable, everyday electronic accessories and practical consumer items for individual use, retail resale, and workplace supply.</p>
+          <div class="eyebrow">Product Catalog</div>
+          <h2>Products &amp; Accessories</h2>
+          <p class="section-copy">Practical everyday electronic accessories available for retail and wholesale inquiries.</p>
         </div>
 
-        <div class="category-grid">
-          <article class="category-card">
-            <div>
-              <span class="category-tag">Category 01</span>
-              <h3>Cables &amp; Connectivity</h3>
-              <p>Durable charging and data transfer cables built for daily home, office, and mobile device setups.</p>
-              <ul class="category-items">
-                <li>USB-C Cables</li>
-                <li>Fast-Charging Cords</li>
-                <li>Data Sync Cables</li>
-                <li>Display &amp; AV Cables</li>
-              </ul>
-            </div>
-            <a class="card-link" href="#contact" data-inquiry="Cables & Connectivity">Inquire About Specs &amp; Availability →</a>
-          </article>
-
-          <article class="category-card">
-            <div>
-              <span class="category-tag">Category 02</span>
-              <h3>USB Hubs &amp; Adapters</h3>
-              <p>Compact expansion accessories that connect laptops, tablets, and desktops to peripherals and storage.</p>
-              <ul class="category-items">
-                <li>Multi-Port USB Hubs</li>
-                <li>USB-C Adapters</li>
-                <li>Card Readers</li>
-                <li>Desktop Expanders</li>
-              </ul>
-            </div>
-            <a class="card-link" href="#contact" data-inquiry="USB Hubs & Adapters">Inquire About Specs &amp; Availability →</a>
-          </article>
-
-          <article class="category-card">
-            <div>
-              <span class="category-tag">Category 03</span>
-              <h3>Charging &amp; Power</h3>
-              <p>Practical power solutions for keeping phones, tablets, and small electronics charged at home or on the go.</p>
-              <ul class="category-items">
-                <li>Wall Chargers</li>
-                <li>Portable Power Banks</li>
-                <li>Multi-Device Charging</li>
-                <li>Travel Power Kits</li>
-              </ul>
-            </div>
-            <a class="card-link" href="#contact" data-inquiry="Charging & Power">Inquire About Specs &amp; Availability →</a>
-          </article>
-
-          <article class="category-card">
-            <div>
-              <span class="category-tag">Category 04</span>
-              <h3>Audio &amp; Everyday Essentials</h3>
-              <p>Functional personal audio and workspace accessories selected for straightforward everyday convenience.</p>
-              <ul class="category-items">
-                <li>Wired &amp; Wireless Earbuds</li>
-                <li>Phone &amp; Tablet Stands</li>
-                <li>Desk Accessories</li>
-                <li>Everyday Utility Items</li>
-              </ul>
-            </div>
-            <a class="card-link" href="#contact" data-inquiry="Audio & Everyday Essentials">Inquire About Specs &amp; Availability →</a>
-          </article>
+        <div class="filter-group" id="filterGroup">
+          <button type="button" class="filter-btn active" data-filter="All">All</button>
+          <button type="button" class="filter-btn" data-filter="Cables & Connectivity">Cables &amp; Connectivity</button>
+          <button type="button" class="filter-btn" data-filter="USB Hubs & Adapters">USB Hubs &amp; Adapters</button>
+          <button type="button" class="filter-btn" data-filter="Charging & Power">Charging &amp; Power</button>
+          <button type="button" class="filter-btn" data-filter="Audio & Everyday Essentials">Audio &amp; Everyday Essentials</button>
         </div>
 
-        <div class="catalog-footer-note">
-          <span>Looking for a specific model, bulk pricing, or our latest product sheet?</span>
-          <a class="btn secondary" href="#contact" data-inquiry="Full Product Sheet / Pricing">Request Product List</a>
+        <div class="product-grid" id="productGrid">
+          <div class="empty-catalog" style="grid-column: 1 / -1;">
+            <h3>Loading products...</h3>
+            <p>Fetching catalog items.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -302,11 +264,15 @@
   </footer>
 
   <script>
-    // Add your business email address between the quotation marks before publishing.
     const BUSINESS_EMAIL = "";
     const menuBtn = document.getElementById("menuBtn");
     const navLinks = document.getElementById("navLinks");
     const messageField = document.getElementById("message");
+    const productGrid = document.getElementById("productGrid");
+    const filterGroup = document.getElementById("filterGroup");
+
+    let allProducts = [];
+    let activeFilter = "All";
 
     menuBtn.addEventListener("click", () => {
       const isOpen = navLinks.classList.toggle("open");
@@ -317,14 +283,87 @@
       menuBtn.setAttribute("aria-expanded", "false");
     }));
 
-    // 点击具体品类询价按钮时，自动预填留言内容
-    document.querySelectorAll("[data-inquiry]").forEach(link => {
-      link.addEventListener("click", () => {
-        const topic = link.getAttribute("data-inquiry");
-        if (topic && !messageField.value.trim()) {
-          messageField.value = "Hi, I would like more information regarding: " + topic + ".\n";
-        }
-        setTimeout(() => messageField.focus(), 350);
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderCatalog() {
+      const list = activeFilter === "All"
+        ? allProducts
+        : allProducts.filter(item => item.category === activeFilter);
+
+      if (!list.length) {
+        productGrid.innerHTML = `
+          <div class="empty-catalog" style="grid-column: 1 / -1;">
+            <h3>No products in this category yet</h3>
+            <p>Please check another category or contact us for current availability.</p>
+          </div>
+        `;
+        return;
+      }
+
+      productGrid.innerHTML = list.map(item => {
+        const imgHtml = item.photo
+          ? `<img src="${escapeHtml(item.photo)}" alt="${escapeHtml(item.name)}" loading="lazy">`
+          : `<span class="no-photo">Photo Coming Soon</span>`;
+        const priceHtml = item.price
+          ? `<div class="product-price">${escapeHtml(item.price)}</div>`
+          : "";
+
+        return `
+          <article class="product-card">
+            <div class="product-img-wrap">${imgHtml}</div>
+            <div class="product-body">
+              <div class="product-cat">${escapeHtml(item.category || "Accessories")}</div>
+              <h3 class="product-title">${escapeHtml(item.name)}</h3>
+              <p class="product-desc">${escapeHtml(item.desc || "")}</p>
+              ${priceHtml}
+              <div class="product-foot">
+                <a class="card-link" href="#contact" data-inquiry="${escapeHtml(item.name)}">Inquire About Item →</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      productGrid.querySelectorAll("[data-inquiry]").forEach(link => {
+        link.addEventListener("click", () => {
+          const topic = link.getAttribute("data-inquiry");
+          if (topic && !messageField.value.trim()) {
+            messageField.value = "Hi, I would like more information about: " + topic + ".\n";
+          }
+          setTimeout(() => messageField.focus(), 350);
+        });
+      });
+    }
+
+    async function loadCatalogJson() {
+      try {
+        const res = await fetch("./products.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("Failed to load products.json");
+        const data = await res.json();
+        allProducts = Array.isArray(data) ? data : [];
+        renderCatalog();
+      } catch (err) {
+        productGrid.innerHTML = `
+          <div class="empty-catalog" style="grid-column: 1 / -1;">
+            <h3>Catalog is being updated</h3>
+            <p>Please contact us directly for product availability and wholesale details.</p>
+          </div>
+        `;
+      }
+    }
+
+    filterGroup.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterGroup.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.getAttribute("data-filter");
+        renderCatalog();
       });
     });
 
@@ -352,6 +391,8 @@
         alert("Your inquiry has been prepared as a text file. Please add your business email address in the website code to enable email submission.");
       }
     });
+
+    loadCatalogJson();
   </script>
 </body>
 </html>
