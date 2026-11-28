@@ -1,21 +1,21 @@
 {
   "categories": [
     {
-      "slug": "bone-conduction",
-      "name": "Bone Conduction",
+      "slug": "bone-conduction-earphones",
+      "name": "Bone Conduction Earphones",
       "desc": "Bone conduction earphones for open-ear listening and everyday wear.",
       "cover": "images/Gemini_Generated_Image_hq4soxhq4soxhq4s.jpeg"
     },
     {
-      "slug": "wired",
-      "name": "Wired",
+      "slug": "wired-earphones",
+      "name": "Wired Earphones",
       "desc": "Wired earphones for direct plug-and-play audio and calls.",
       "cover": "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
     },
     {
-      "slug": "wireless",
-      "name": "Wireless",
-      "desc": "Wireless headphones for cable-free daily listening.",
+      "slug": "wireless-earphones",
+      "name": "Wireless Earphones",
+      "desc": "Wireless earphones for cable-free daily listening.",
       "cover": "images/Gemini_Generated_Image_r641myr641myr641.jpeg"
     },
     {
@@ -58,7 +58,7 @@
   "products": [
     {
       "sku": "BC-01",
-      "category": "bone-conduction",
+      "category": "bone-conduction-earphones",
       "name": "Bone Conduction Earphones",
       "price": "Retail & Wholesale Available",
       "desc": "Lightweight wrap-around bone conduction earphones for daily use.",
@@ -66,7 +66,7 @@
     },
     {
       "sku": "WR-01",
-      "category": "wired",
+      "category": "wired-earphones",
       "name": "Wired In-Ear Earphones",
       "price": "Retail & Wholesale Available",
       "desc": "Wired in-ear earphones with braided cable and inline control.",
@@ -74,10 +74,10 @@
     },
     {
       "sku": "WL-01",
-      "category": "wireless",
-      "name": "Wireless Over-Ear Headphones",
+      "category": "wireless-earphones",
+      "name": "Wireless Headphones",
       "price": "Retail & Wholesale Available",
-      "desc": "Over-ear wireless headphones with cushioned ear cups for comfort.",
+      "desc": "Wireless headphones with cushioned ear cups for comfort.",
       "photo": "images/Gemini_Generated_Image_r641myr641myr641.jpeg"
     },
     {
