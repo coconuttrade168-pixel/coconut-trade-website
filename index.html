@@ -47,7 +47,7 @@
     .btn.primary:hover, .nav-cta:hover { background: var(--green-dark); }
     .btn.secondary:hover { background: var(--pale); }
     section { padding: 82px 0; }
-    .section-head { max-width: 650px; margin-bottom: 28px; }
+    .section-head { max-width: 650px; margin-bottom: 32px; }
     h2 { margin: 8px 0 10px; font-size: clamp(29px, 4vw, 42px); line-height: 1.2; letter-spacing: -1.5px; }
     .section-copy { color: var(--muted); margin: 0; }
     .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 70px; align-items: start; }
@@ -55,14 +55,50 @@
     .about-note strong { display: block; font-size: 18px; margin-bottom: 8px; }
     .about-note p { margin: 0; color: var(--muted); font-size: 14px; }
 
-    /* 产品目录样式 */
+    /* 两级产品目录样式 */
     .products { background: #fafbf9; }
-    .filter-group { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-    .filter-btn {
-      border: 1px solid var(--line); background: white; color: #536057;
-      padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 600; cursor: pointer;
+    .category-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .category-card {
+      background: white; border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+      display: grid; grid-template-columns: 170px 1fr; cursor: pointer; text-align: left;
+      transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
     }
-    .filter-btn.active { background: var(--green); border-color: var(--green); color: white; }
+    .category-card:hover {
+      border-color: var(--green); transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(32,41,35,.05);
+    }
+    .cat-thumb {
+      background: var(--pale); display: flex; align-items: center; justify-content: center;
+      overflow: hidden; min-height: 170px;
+    }
+    .cat-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .cat-body { padding: 22px 24px; display: flex; flex-direction: column; justify-content: space-between; }
+    .cat-meta {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-bottom: 8px;
+    }
+    .cat-count {
+      font-size: 11px; font-weight: 700; color: var(--green); background: var(--pale);
+      padding: 3px 9px; border-radius: 999px;
+    }
+    .cat-body h3 { margin: 0 0 8px; font-size: 20px; letter-spacing: -.4px; color: var(--ink); }
+    .cat-body p { margin: 0 0 14px; color: var(--muted); font-size: 13.5px; line-height: 1.55; }
+    .cat-cta { font-size: 13px; font-weight: 650; color: var(--green); }
+    .category-card:hover .cat-cta { color: var(--green-dark); }
+
+    /* 分类详情页（进入某个大分类后显示） */
+    .detail-bar {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+      gap: 14px; padding-bottom: 20px; margin-bottom: 26px; border-bottom: 1px solid var(--line);
+    }
+    .back-btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 9px 15px;
+      border: 1px solid var(--line); border-radius: 5px; background: white;
+      font-size: 13px; font-weight: 650; color: var(--ink); cursor: pointer;
+    }
+    .back-btn:hover { border-color: var(--green); color: var(--green); }
+    .detail-title-wrap h3 { margin: 0; font-size: 24px; letter-spacing: -.5px; }
+    .detail-title-wrap p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
 
     .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
     .product-card {
@@ -77,7 +113,7 @@
     .product-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .no-photo { color: var(--muted); font-size: 12px; font-weight: 600; }
     .product-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
-    .product-cat {
+    .product-sku {
       font-size: 11px; font-weight: 700; color: var(--green); text-transform: uppercase;
       letter-spacing: .6px; margin-bottom: 6px;
     }
@@ -120,6 +156,7 @@
     .footer-links { display: flex; gap: 20px; color: #536057; font-size: 12px; }
 
     @media (max-width: 960px) {
+      .category-grid { grid-template-columns: 1fr; }
       .product-grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 760px) {
@@ -134,6 +171,8 @@
       .hero-copy { font-size: 15px; }
       section { padding: 64px 0; }
       .about-grid, .product-grid, .wholesale-grid, .contact-grid { grid-template-columns: 1fr; gap: 20px; }
+      .category-card { grid-template-columns: 1fr; }
+      .cat-thumb { min-height: 160px; }
       .footer-row { align-items: flex-start; flex-direction: column; }
     }
   </style>
@@ -146,7 +185,7 @@
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
-        <a href="#products">Products</a>
+        <a href="#products" id="navProductsLink">Products</a>
         <a href="#wholesale">Wholesale</a>
         <a class="nav-cta" href="#contact">Contact Us</a>
       </nav>
@@ -185,22 +224,15 @@
       <div class="wrap">
         <div class="section-head">
           <div class="eyebrow">Product Catalog</div>
-          <h2>Products &amp; Accessories</h2>
-          <p class="section-copy">Practical everyday electronic accessories available for retail and wholesale inquiries.</p>
+          <h2>Browse by Category</h2>
+          <p class="section-copy">Select a product category below to view available models, photos, and inquiry details.</p>
         </div>
 
-        <div class="filter-group" id="filterGroup">
-          <button type="button" class="filter-btn active" data-filter="All">All</button>
-          <button type="button" class="filter-btn" data-filter="Cables & Connectivity">Cables &amp; Connectivity</button>
-          <button type="button" class="filter-btn" data-filter="USB Hubs & Adapters">USB Hubs &amp; Adapters</button>
-          <button type="button" class="filter-btn" data-filter="Charging & Power">Charging &amp; Power</button>
-          <button type="button" class="filter-btn" data-filter="Audio & Everyday Essentials">Audio &amp; Everyday Essentials</button>
-        </div>
-
-        <div class="product-grid" id="productGrid">
-          <div class="empty-catalog" style="grid-column: 1 / -1;">
-            <h3>Loading products...</h3>
-            <p>Fetching catalog items.</p>
+        <!-- 动态渲染区：默认显示大分类卡片，点进某个分类后显示该分类全部商品 -->
+        <div id="catalogContainer">
+          <div class="empty-catalog">
+            <h3>Loading catalog...</h3>
+            <p>Fetching product categories.</p>
           </div>
         </div>
       </div>
@@ -268,11 +300,11 @@
     const menuBtn = document.getElementById("menuBtn");
     const navLinks = document.getElementById("navLinks");
     const messageField = document.getElementById("message");
-    const productGrid = document.getElementById("productGrid");
-    const filterGroup = document.getElementById("filterGroup");
+    const catalogContainer = document.getElementById("catalogContainer");
+    const productsSection = document.getElementById("products");
 
-    let allProducts = [];
-    let activeFilter = "All";
+    let catalogData = { categories: [], products: [] };
+    let selectedCategorySlug = null;
 
     menuBtn.addEventListener("click", () => {
       const isOpen = navLinks.classList.toggle("open");
@@ -283,6 +315,14 @@
       menuBtn.setAttribute("aria-expanded", "false");
     }));
 
+    // 点击导航栏 Products 时回到大分类总览
+    document.getElementById("navProductsLink").addEventListener("click", () => {
+      if (selectedCategorySlug) {
+        selectedCategorySlug = null;
+        renderCatalogView();
+      }
+    });
+
     function escapeHtml(str) {
       return String(str || "")
         .replace(/&/g, "&amp;")
@@ -291,46 +331,35 @@
         .replace(/"/g, "&quot;");
     }
 
-    function renderCatalog() {
-      const list = activeFilter === "All"
-        ? allProducts
-        : allProducts.filter(item => item.category === activeFilter);
-
-      if (!list.length) {
-        productGrid.innerHTML = `
-          <div class="empty-catalog" style="grid-column: 1 / -1;">
-            <h3>No products in this category yet</h3>
-            <p>Please check another category or contact us for current availability.</p>
-          </div>
-        `;
-        return;
+    function openCategory(slug, pushHash = true) {
+      selectedCategorySlug = slug;
+      if (pushHash) {
+        history.pushState({ category: slug }, "", "#products-" + encodeURIComponent(slug));
       }
+      renderCatalogView();
+      productsSection.scrollIntoView({ behavior: "smooth" });
+    }
 
-      productGrid.innerHTML = list.map(item => {
-        const imgHtml = item.photo
-          ? `<img src="${escapeHtml(item.photo)}" alt="${escapeHtml(item.name)}" loading="lazy">`
-          : `<span class="no-photo">Photo Coming Soon</span>`;
-        const priceHtml = item.price
-          ? `<div class="product-price">${escapeHtml(item.price)}</div>`
-          : "";
+    function closeCategory(pushHash = true) {
+      selectedCategorySlug = null;
+      if (pushHash) {
+        history.pushState({ category: null }, "", "#products");
+      }
+      renderCatalogView();
+    }
 
-        return `
-          <article class="product-card">
-            <div class="product-img-wrap">${imgHtml}</div>
-            <div class="product-body">
-              <div class="product-cat">${escapeHtml(item.category || "Accessories")}</div>
-              <h3 class="product-title">${escapeHtml(item.name)}</h3>
-              <p class="product-desc">${escapeHtml(item.desc || "")}</p>
-              ${priceHtml}
-              <div class="product-foot">
-                <a class="card-link" href="#contact" data-inquiry="${escapeHtml(item.name)}">Inquire About Item →</a>
-              </div>
-            </div>
-          </article>
-        `;
-      }).join("");
+    window.addEventListener("popstate", () => {
+      const hash = window.location.hash || "";
+      if (hash.startsWith("#products-")) {
+        selectedCategorySlug = decodeURIComponent(hash.replace("#products-", ""));
+      } else {
+        selectedCategorySlug = null;
+      }
+      renderCatalogView();
+    });
 
-      productGrid.querySelectorAll("[data-inquiry]").forEach(link => {
+    function bindInquiryLinks() {
+      catalogContainer.querySelectorAll("[data-inquiry]").forEach(link => {
         link.addEventListener("click", () => {
           const topic = link.getAttribute("data-inquiry");
           if (topic && !messageField.value.trim()) {
@@ -341,31 +370,134 @@
       });
     }
 
-    async function loadCatalogJson() {
+    function renderCatalogView() {
+      const { categories, products } = catalogData;
+
+      // 视图 2：已选中某个大分类 -> 展示该分类下的全部商品
+      if (selectedCategorySlug) {
+        const catObj = categories.find(c => c.slug === selectedCategorySlug);
+        const catName = catObj ? catObj.name : selectedCategorySlug;
+        const catDesc = catObj ? catObj.desc : "";
+        const items = products.filter(p => p.category === selectedCategorySlug);
+
+        const itemsHtml = items.length
+          ? `<div class="product-grid">
+              ${items.map(item => {
+                const imgHtml = item.photo
+                  ? `<img src="${escapeHtml(item.photo)}" alt="${escapeHtml(item.name)}" loading="lazy">`
+                  : `<span class="no-photo">Photo Coming Soon</span>`;
+                const skuHtml = item.sku ? `<div class="product-sku">Model / SKU: ${escapeHtml(item.sku)}</div>` : "";
+                const priceHtml = item.price ? `<div class="product-price">${escapeHtml(item.price)}</div>` : "";
+
+                return `
+                  <article class="product-card">
+                    <div class="product-img-wrap">${imgHtml}</div>
+                    <div class="product-body">
+                      ${skuHtml}
+                      <h3 class="product-title">${escapeHtml(item.name)}</h3>
+                      <p class="product-desc">${escapeHtml(item.desc || "")}</p>
+                      ${priceHtml}
+                      <div class="product-foot">
+                        <a class="card-link" href="#contact" data-inquiry="${escapeHtml(item.name)}">Inquire About Item →</a>
+                      </div>
+                    </div>
+                  </article>
+                `;
+              }).join("")}
+            </div>`
+          : `<div class="empty-catalog">
+              <h3>No items listed in ${escapeHtml(catName)} yet</h3>
+              <p>Please contact us for current availability and product options in this category.</p>
+            </div>`;
+
+        catalogContainer.innerHTML = `
+          <div class="detail-bar">
+            <div class="detail-title-wrap">
+              <h3>${escapeHtml(catName)} (${items.length})</h3>
+              ${catDesc ? `<p>${escapeHtml(catDesc)}</p>` : ""}
+            </div>
+            <button type="button" class="back-btn" id="backToCatsBtn">← Back to All Categories</button>
+          </div>
+          ${itemsHtml}
+        `;
+
+        document.getElementById("backToCatsBtn").addEventListener("click", () => closeCategory(true));
+        bindInquiryLinks();
+        return;
+      }
+
+      // 视图 1：默认展示所有大分类卡片
+      if (!categories.length) {
+        catalogContainer.innerHTML = `
+          <div class="empty-catalog">
+            <h3>Catalog is being updated</h3>
+            <p>Please contact us directly for product availability and wholesale details.</p>
+          </div>
+        `;
+        return;
+      }
+
+      catalogContainer.innerHTML = `
+        <div class="category-grid">
+          ${categories.map(cat => {
+            const count = products.filter(p => p.category === cat.slug).length;
+            const firstWithPhoto = products.find(p => p.category === cat.slug && p.photo);
+            const coverSrc = cat.cover || (firstWithPhoto ? firstWithPhoto.photo : "");
+            const thumbHtml = coverSrc
+              ? `<img src="${escapeHtml(coverSrc)}" alt="${escapeHtml(cat.name)}" loading="lazy">`
+              : `<span class="no-photo">${escapeHtml(cat.name)}</span>`;
+
+            return `
+              <button type="button" class="category-card" data-cat-slug="${escapeHtml(cat.slug)}">
+                <div class="cat-thumb">${thumbHtml}</div>
+                <div class="cat-body">
+                  <div>
+                    <div class="cat-meta">
+                      <span class="cat-count">${count} ${count === 1 ? "item" : "items"}</span>
+                    </div>
+                    <h3>${escapeHtml(cat.name)}</h3>
+                    <p>${escapeHtml(cat.desc || "")}</p>
+                  </div>
+                  <span class="cat-cta">View All ${escapeHtml(cat.name)} →</span>
+                </div>
+              </button>
+            `;
+          }).join("")}
+        </div>
+      `;
+
+      catalogContainer.querySelectorAll("[data-cat-slug]").forEach(card => {
+        card.addEventListener("click", () => {
+          openCategory(card.getAttribute("data-cat-slug"), true);
+        });
+      });
+    }
+
+    async function initCatalog() {
       try {
         const res = await fetch("./products.json", { cache: "no-store" });
-        if (!res.ok) throw new Error("Failed to load products.json");
+        if (!res.ok) throw new Error("Failed to fetch products.json");
         const data = await res.json();
-        allProducts = Array.isArray(data) ? data : [];
-        renderCatalog();
+        catalogData = {
+          categories: Array.isArray(data.categories) ? data.categories : [],
+          products: Array.isArray(data.products) ? data.products : []
+        };
+
+        // 如果地址栏直接带了 #products-earbuds 这类分类锚点，自动进入该分类
+        const hash = window.location.hash || "";
+        if (hash.startsWith("#products-")) {
+          selectedCategorySlug = decodeURIComponent(hash.replace("#products-", ""));
+        }
+        renderCatalogView();
       } catch (err) {
-        productGrid.innerHTML = `
-          <div class="empty-catalog" style="grid-column: 1 / -1;">
+        catalogContainer.innerHTML = `
+          <div class="empty-catalog">
             <h3>Catalog is being updated</h3>
             <p>Please contact us directly for product availability and wholesale details.</p>
           </div>
         `;
       }
     }
-
-    filterGroup.querySelectorAll(".filter-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        filterGroup.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        activeFilter = btn.getAttribute("data-filter");
-        renderCatalog();
-      });
-    });
 
     document.getElementById("year").textContent = new Date().getFullYear();
     document.getElementById("contactForm").addEventListener("submit", event => {
@@ -392,7 +524,7 @@
       }
     });
 
-    loadCatalogJson();
+    initCatalog();
   </script>
 </body>
 </html>
