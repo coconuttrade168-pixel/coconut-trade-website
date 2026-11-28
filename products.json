@@ -7,22 +7,22 @@
       "cover": "images/Gemini_Generated_Image_hq4soxhq4soxhq4s.jpeg"
     },
     {
+      "slug": "wireless-earphones",
+      "name": "Wireless Earphones",
+      "desc": "Everyday wireless Bluetooth earphones for calls, commuting, and audio.",
+      "cover": ""
+    },
+    {
+      "slug": "over-ear-headphones",
+      "name": "Over-Ear Headphones",
+      "desc": "Over-ear headphones with cushioned ear cups for extended listening comfort.",
+      "cover": "images/Gemini_Generated_Image_r641myr641myr641_2.jpeg"
+    },
+    {
       "slug": "wired-earphones",
       "name": "Wired Earphones",
       "desc": "Wired earphones for direct plug-and-play audio and calls.",
       "cover": "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
-    },
-    {
-      "slug": "wireless-earphones",
-      "name": "Wireless Earphones",
-      "desc": "Compact wireless earphones for everyday calls, commuting, and audio.",
-      "cover": ""
-    },
-    {
-      "slug": "over-ear-wireless-headphones",
-      "name": "Over-Ear Wireless Headphones",
-      "desc": "Over-ear wireless headphones with cushioned ear cups for daily comfort.",
-      "cover": "images/Gemini_Generated_Image_r641myr641myr641_2.jpeg"
     },
     {
       "slug": "usb-hubs",
@@ -31,22 +31,22 @@
       "cover": "images/Gemini_Generated_Image_v882czv882czv882.jpeg"
     },
     {
-      "slug": "cables",
-      "name": "Cables",
-      "desc": "Charging and data cables for everyday device connections.",
-      "cover": "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
-    },
-    {
       "slug": "power-banks",
       "name": "Power Banks",
       "desc": "Portable power banks for everyday charging on the go.",
       "cover": "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1_2.jpeg"
     },
     {
-      "slug": "wall-chargers",
-      "name": "Wall Chargers",
-      "desc": "Wall chargers for everyday device charging.",
+      "slug": "chargers",
+      "name": "Chargers",
+      "desc": "Wall chargers and power adapters for everyday device charging.",
       "cover": "images/Gemini_Generated_Image_yn7c7yyn7c7yyn7c.jpeg"
+    },
+    {
+      "slug": "cables",
+      "name": "Cables",
+      "desc": "Charging and data cables for everyday device connections.",
+      "cover": "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
     },
     {
       "slug": "phone-cases",
@@ -61,9 +61,9 @@
       "cover": "images/Gemini_Generated_Image_w1mjtw1mjtw1mjtw.jpeg"
     },
     {
-      "slug": "lighting",
-      "name": "Lighting",
-      "desc": "Desk lamps for workspaces, reading, and everyday lighting.",
+      "slug": "led-light",
+      "name": "LED Light",
+      "desc": "Compact LED lights for everyday indoor, cabinet, and workspace illumination.",
       "cover": "images/Gemini_Generated_Image_mvrkeimvrkeimvrk.jpeg"
     }
   ],
@@ -77,28 +77,28 @@
       "photo": "images/Gemini_Generated_Image_hq4soxhq4soxhq4s.jpeg"
     },
     {
+      "sku": "WE-01",
+      "category": "wireless-earphones",
+      "name": "Wireless Bluetooth Earphones",
+      "price": "Retail & Wholesale Available",
+      "desc": "Compact wireless Bluetooth earphones for everyday listening and calls.",
+      "photo": ""
+    },
+    {
+      "sku": "OE-01",
+      "category": "over-ear-headphones",
+      "name": "Over-Ear Headphones",
+      "price": "Retail & Wholesale Available",
+      "desc": "Over-ear headphones with cushioned ear cups for comfort.",
+      "photo": "images/Gemini_Generated_Image_r641myr641myr641_2.jpeg"
+    },
+    {
       "sku": "WR-01",
       "category": "wired-earphones",
       "name": "Wired In-Ear Earphones",
       "price": "Retail & Wholesale Available",
       "desc": "Wired in-ear earphones with braided cable and inline control.",
       "photo": "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
-    },
-    {
-      "sku": "WE-01",
-      "category": "wireless-earphones",
-      "name": "Wireless Earphones",
-      "price": "Retail & Wholesale Available",
-      "desc": "Compact wireless earphones for everyday listening and calls.",
-      "photo": ""
-    },
-    {
-      "sku": "OEW-01",
-      "category": "over-ear-wireless-headphones",
-      "name": "Over-Ear Wireless Headphones",
-      "price": "Retail & Wholesale Available",
-      "desc": "Wireless over-ear headphones with cushioned ear cups for comfort.",
-      "photo": "images/Gemini_Generated_Image_r641myr641myr641_2.jpeg"
     },
     {
       "sku": "HB-01",
@@ -109,14 +109,6 @@
       "photo": "images/Gemini_Generated_Image_v882czv882czv882.jpeg"
     },
     {
-      "sku": "CB-01",
-      "category": "cables",
-      "name": "Braided Charging & Data Cable",
-      "price": "Retail & Wholesale Available",
-      "desc": "Durable braided cable for everyday charging and data sync.",
-      "photo": "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
-    },
-    {
       "sku": "PB-01",
       "category": "power-banks",
       "name": "Digital Display Power Bank",
@@ -125,12 +117,20 @@
       "photo": "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1_2.jpeg"
     },
     {
-      "sku": "WC-01",
-      "category": "wall-chargers",
-      "name": "Multi-Port Wall Charger",
+      "sku": "CH-01",
+      "category": "chargers",
+      "name": "Multi-Port Charger",
       "price": "Retail & Wholesale Available",
-      "desc": "Compact wall charger with multiple ports for daily charging.",
+      "desc": "Compact charger with multiple ports for daily charging.",
       "photo": "images/Gemini_Generated_Image_yn7c7yyn7c7yyn7c.jpeg"
+    },
+    {
+      "sku": "CB-01",
+      "category": "cables",
+      "name": "Braided Charging & Data Cable",
+      "price": "Retail & Wholesale Available",
+      "desc": "Durable braided cable for everyday charging and data sync.",
+      "photo": "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
     },
     {
       "sku": "PC-01",
@@ -149,11 +149,11 @@
       "photo": "images/Gemini_Generated_Image_w1mjtw1mjtw1mjtw.jpeg"
     },
     {
-      "sku": "LT-01",
-      "category": "lighting",
-      "name": "Adjustable LED Desk Lamp",
+      "sku": "LL-01",
+      "category": "led-light",
+      "name": "LED Light",
       "price": "Retail & Wholesale Available",
-      "desc": "Compact desk lamp with flexible arm for everyday workspace lighting.",
+      "desc": "Compact LED light for practical everyday lighting.",
       "photo": "images/Gemini_Generated_Image_mvrkeimvrkeimvrk.jpeg"
     }
   ]
