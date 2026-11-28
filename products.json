@@ -13,6 +13,12 @@
       "cover": "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
     },
     {
+      "slug": "wireless-earphones",
+      "name": "Wireless Earphones",
+      "desc": "Compact wireless earphones for everyday calls, commuting, and audio.",
+      "cover": ""
+    },
+    {
       "slug": "over-ear-wireless-headphones",
       "name": "Over-Ear Wireless Headphones",
       "desc": "Over-ear wireless headphones with cushioned ear cups for daily comfort.",
@@ -77,6 +83,14 @@
       "price": "Retail & Wholesale Available",
       "desc": "Wired in-ear earphones with braided cable and inline control.",
       "photo": "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
+    },
+    {
+      "sku": "WE-01",
+      "category": "wireless-earphones",
+      "name": "Wireless Earphones",
+      "price": "Retail & Wholesale Available",
+      "desc": "Compact wireless earphones for everyday listening and calls.",
+      "photo": ""
     },
     {
       "sku": "OEW-01",
