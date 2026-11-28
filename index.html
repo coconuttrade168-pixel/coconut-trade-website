@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coconut Trade Inc. offers practical consumer products and electronic accessories for everyday use, with wholesale opportunities for business buyers.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Coconut Trade Inc. | Consumer Products &amp; Wholesale</title>
+  <style>
+    :root {
+      --ink: #202923;
+      --muted: #68736c;
+      --green: #47765d;
+      --green-dark: #315b45;
+      --pale: #f3f6f2;
+      --line: #e7ebe6;
+      --white: #fff;
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--white);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.94);
+      backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .wordmark { font-size: 17px; font-weight: 750; letter-spacing: -.45px; white-space: nowrap; }
+    .nav-links { display: flex; align-items: center; gap: 30px; font-size: 13px; color: #536057; }
+    .nav-links a:hover, .footer-links a:hover { color: var(--green); }
+    .nav-cta { color: white !important; background: var(--green); padding: 10px 17px; border-radius: 5px; }
+    .menu-btn { display: none; border: 1px solid var(--line); background: white; border-radius: 5px; padding: 8px 11px; color: var(--ink); }
+    .hero { padding: 112px 0 105px; background: linear-gradient(180deg, #fff 0%, #fbfcfa 100%); }
+    .eyebrow { color: var(--green); font-size: 11px; font-weight: 750; letter-spacing: 2px; text-transform: uppercase; }
+    h1 { max-width: 760px; margin: 18px 0 22px; font-size: clamp(42px, 6.4vw, 72px); line-height: 1.08; letter-spacing: -3.6px; font-weight: 720; }
+    h1 span { color: var(--green); }
+    .hero-copy { max-width: 650px; color: var(--muted); font-size: 17px; line-height: 1.85; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 13px 21px; border-radius: 5px; font-size: 13px; font-weight: 650; border: 1px solid var(--green); }
+    .btn.primary { color: white; background: var(--green); }
+    .btn.primary:hover, .nav-cta:hover { background: var(--green-dark); }
+    .btn.secondary { color: var(--green-dark); background: white; }
+    section { padding: 82px 0; }
+    .section-head { max-width: 650px; margin-bottom: 34px; }
+    h2 { margin: 8px 0 12px; font-size: clamp(29px, 4vw, 42px); line-height: 1.2; letter-spacing: -1.5px; }
+    .section-copy { color: var(--muted); margin: 0; }
+    .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 70px; align-items: start; }
+    .about-note { background: var(--pale); padding: 30px; border-radius: 7px; }
+    .about-note strong { display: block; font-size: 18px; margin-bottom: 8px; }
+    .about-note p { margin: 0; color: var(--muted); font-size: 14px; }
+    .products { background: #fafbf9; }
+    .empty-catalog { border: 1px dashed #cbd5cb; border-radius: 7px; padding: 55px 24px; text-align: center; background: white; }
+    .empty-catalog h3 { margin: 0 0 8px; font-size: 19px; }
+    .empty-catalog p { margin: 0; color: var(--muted); font-size: 14px; }
+    .wholesale-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 55px; align-items: center; }
+    .wholesale-panel { background: var(--pale); padding: 36px; border-radius: 7px; }
+    .wholesale-panel ul { padding-left: 19px; margin: 16px 0 0; color: #536057; font-size: 14px; }
+    .wholesale-panel li { padding: 5px 0; }
+    .contact { background: #fafbf9; }
+    .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 65px; }
+    .contact-card { background: white; border: 1px solid var(--line); border-radius: 7px; padding: 28px; }
+    .contact-card label { display: block; font-size: 12px; font-weight: 650; margin: 13px 0 6px; }
+    .contact-card input, .contact-card textarea {
+      width: 100%; border: 1px solid #dfe5df; border-radius: 4px; padding: 12px;
+      font: inherit; font-size: 14px; background: white; color: var(--ink);
+    }
+    .contact-card textarea { min-height: 112px; resize: vertical; }
+    .contact-card input:focus, .contact-card textarea:focus { outline: 2px solid #b8cdbd; border-color: var(--green); }
+    .contact-card button { margin-top: 18px; cursor: pointer; }
+    .form-note { color: var(--muted); font-size: 11px; margin: 12px 0 0; }
+    footer { padding: 32px 0; border-top: 1px solid var(--line); }
+    .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-small { color: var(--muted); font-size: 11px; }
+    .footer-links { display: flex; gap: 20px; color: #536057; font-size: 12px; }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 36px, var(--max)); }
+      .nav { min-height: 68px; }
+      .menu-btn { display: block; }
+      .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 18px 22px 22px; background: white; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 16px; }
+      .nav-links.open { display: flex; }
+      .nav-cta { text-align: center; }
+      .hero { padding: 82px 0 76px; }
+      h1 { letter-spacing: -2.2px; }
+      .hero-copy { font-size: 15px; }
+      section { padding: 64px 0; }
+      .about-grid, .wholesale-grid, .contact-grid { grid-template-columns: 1fr; gap: 26px; }
+      .footer-row { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="wordmark" href="#home" aria-label="Coconut Trade Inc. home">Coconut Trade Inc.</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">Menu</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#wholesale">Wholesale</a>
+        <a class="nav-cta" href="#contact">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="eyebrow">Consumer Products &amp; Accessories</div>
+        <h1>Practical products.<br><span>Made for everyday needs.</span></h1>
+        <p class="hero-copy">Coconut Trade Inc. offers consumer products and electronic accessories for everyday use. Whether you are shopping for practical essentials or sourcing products for your business, explore our offerings or contact us to discuss wholesale opportunities.</p>
+        <div class="actions">
+          <a class="btn primary" href="#products">Explore Products</a>
+          <a class="btn secondary" href="#wholesale">Wholesale Inquiries</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="eyebrow">About Us</div>
+          <h2>Useful products.<br>Straightforward service.</h2>
+          <p class="section-copy">Coconut Trade Inc. is a consumer products and electronic accessories business focused on connecting customers and business buyers with practical products for everyday use.</p>
+          <p class="section-copy" style="margin-top:14px">We aim to make product sourcing simple through clear information, responsive communication, and flexible purchasing options.</p>
+        </div>
+        <div class="about-note">
+          <strong>For everyday customers and business buyers</strong>
+          <p>From individual product inquiries to wholesale discussions, we welcome conversations about your needs and how we may be able to help.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Products &amp; Accessories</div>
+          <h2>Explore our product range.</h2>
+          <p class="section-copy">Our online catalog is being prepared. Please contact us if you are looking for a particular product or would like information about availability.</p>
+        </div>
+        <div class="empty-catalog">
+          <h3>Product catalog coming soon</h3>
+          <p>For current product information, availability, and pricing, please get in touch with our team.</p>
+          <div class="actions" style="justify-content:center;margin-top:22px">
+            <a class="btn primary" href="#contact">Ask About Products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="wholesale">
+      <div class="wrap wholesale-grid">
+        <div>
+          <div class="eyebrow">Wholesale</div>
+          <h2>Looking for products for your business?</h2>
+          <p class="section-copy">We welcome inquiries from retailers, small businesses, and other organizations interested in product sourcing and wholesale purchasing.</p>
+          <div class="actions"><a class="btn primary" href="#contact">Start a Conversation</a></div>
+        </div>
+        <div class="wholesale-panel">
+          <strong>Let us know what you need.</strong>
+          <ul>
+            <li>Products or categories you are interested in</li>
+            <li>Estimated quantities</li>
+            <li>Your business location</li>
+            <li>Your preferred way to be contacted</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <div class="eyebrow">Contact</div>
+          <h2>Let's talk about what you need.</h2>
+          <p class="section-copy">Have a product question or wholesale inquiry? Send us a message and include a few details so we can better understand your request.</p>
+          <p class="section-copy" style="margin-top:18px;font-size:13px">Coconut Trade Inc.<br>United States</p>
+        </div>
+        <form class="contact-card" id="contactForm">
+          <label for="name">Name</label>
+          <input id="name" name="name" autocomplete="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="company">Company / Store (Optional)</label>
+          <input id="company" name="company" autocomplete="organization">
+          <label for="message">How can we help?</label>
+          <textarea id="message" name="message" required placeholder="Tell us what products or information you are looking for."></textarea>
+          <button class="btn primary" type="submit">Send Inquiry</button>
+          <p class="form-note">This starter form opens your email app. It does not store or transmit submissions on this website.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div>
+        <div class="wordmark">Coconut Trade Inc.</div>
+        <div class="footer-small">Consumer Products &amp; Electronic Accessories</div>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a><a href="#products">Products</a><a href="#wholesale">Wholesale</a><a href="#contact">Contact</a>
+      </div>
+      <div class="footer-small">© <span id="year"></span> Coconut Trade Inc. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Add your business email address between the quotation marks before publishing.
+    const BUSINESS_EMAIL = "";
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }));
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("contactForm").addEventListener("submit", event => {
+      event.preventDefault();
+      const form = new FormData(event.currentTarget);
+      const subject = encodeURIComponent("Website Inquiry - Coconut Trade Inc.");
+      const body = encodeURIComponent(
+        "Name: " + form.get("name") + "\n" +
+        "Email: " + form.get("email") + "\n" +
+        "Company / Store: " + (form.get("company") || "Not provided") + "\n\n" +
+        "Message:\n" + form.get("message")
+      );
+      if (BUSINESS_EMAIL.trim()) {
+        window.location.href = "mailto:" + BUSINESS_EMAIL.trim() + "?subject=" + subject + "&body=" + body;
+      } else {
+        const file = new Blob([decodeURIComponent(body.replace(/\+/g, " "))], {type: "text/plain;charset=utf-8"});
+        const url = URL.createObjectURL(file);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = "coconut-trade-inquiry.txt";
+        link.click();
+        URL.revokeObjectURL(url);
+        alert("Your inquiry has been prepared as a text file. Please add your business email address in the website code to enable email submission.");
+      }
+    });
+  </script>
+</body>
+</html>
