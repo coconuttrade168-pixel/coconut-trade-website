@@ -1,70 +1,140 @@
 {
   "categories": [
     {
-      "slug": "earbuds",
-      "name": "Earbuds & Audio",
-      "desc": "Wired and wireless earbuds, headsets, and everyday personal audio accessories.",
-      "cover": "images/earbuds-cover.jpg"
+      "slug": "bone-conduction",
+      "name": "Bone Conduction",
+      "desc": "Bone conduction earphones for open-ear listening and everyday wear.",
+      "cover": "images/Gemini_Generated_Image_hq4soxhq4soxhq4s.jpeg"
+    },
+    {
+      "slug": "wired",
+      "name": "Wired",
+      "desc": "Wired earphones for direct plug-and-play audio and calls.",
+      "cover": "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
+    },
+    {
+      "slug": "wireless",
+      "name": "Wireless",
+      "desc": "Wireless headphones for cable-free daily listening.",
+      "cover": "images/Gemini_Generated_Image_r641myr641myr641.jpeg"
+    },
+    {
+      "slug": "usb-hubs",
+      "name": "USB Hubs",
+      "desc": "Multi-port USB hubs for expanding ports on laptops and desktops.",
+      "cover": "images/Gemini_Generated_Image_v882czv882czv882.jpeg"
     },
     {
       "slug": "cables",
-      "name": "Cables & Connectivity",
-      "desc": "USB-C, Lightning, fast-charging, and data transfer cables for daily use.",
-      "cover": "images/cables-cover.jpg"
+      "name": "Cables",
+      "desc": "Charging and data cables for everyday device connections.",
+      "cover": "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
     },
     {
-      "slug": "hubs",
-      "name": "USB Hubs & Adapters",
-      "desc": "Multi-port USB hubs, card readers, and compact adapters for laptops and desktops.",
-      "cover": "images/hubs-cover.jpg"
-    },
-    {
-      "slug": "power",
+      "slug": "charging-power",
       "name": "Charging & Power",
-      "desc": "Wall chargers, portable power banks, and everyday charging essentials.",
-      "cover": "images/power-cover.jpg"
+      "desc": "Power banks and wall chargers for everyday charging needs.",
+      "cover": "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1.jpeg"
+    },
+    {
+      "slug": "phone-cases",
+      "name": "Phone Cases",
+      "desc": "Protective phone cases for daily drop and scratch protection.",
+      "cover": "images/Gemini_Generated_Image_4p8yyb4p8yyb4p8y.jpeg"
+    },
+    {
+      "slug": "phone-stands",
+      "name": "Phone Stands",
+      "desc": "Desktop stands for hands-free phone viewing and desk setups.",
+      "cover": "images/Gemini_Generated_Image_w1mjtw1mjtw1mjtw.jpeg"
+    },
+    {
+      "slug": "lighting",
+      "name": "Lighting",
+      "desc": "Desk lamps for workspaces, reading, and everyday lighting.",
+      "cover": "images/Gemini_Generated_Image_mvrkeimvrkeimvrk.jpeg"
     }
   ],
   "products": [
     {
-      "sku": "EB-101",
-      "category": "earbuds",
-      "name": "Wireless Bluetooth Earbuds",
+      "sku": "BC-01",
+      "category": "bone-conduction",
+      "name": "Bone Conduction Earphones",
       "price": "Retail & Wholesale Available",
-      "desc": "Compact wireless earbuds with charging case for daily commuting, calls, and media.",
-      "photo": "images/earbuds-01.jpg"
+      "desc": "Lightweight wrap-around bone conduction earphones for daily use.",
+      "photo": "images/Gemini_Generated_Image_hq4soxhq4soxhq4s.jpeg"
     },
     {
-      "sku": "EB-102",
-      "category": "earbuds",
-      "name": "USB-C Wired Earphones with Mic",
+      "sku": "WR-01",
+      "category": "wired",
+      "name": "Wired In-Ear Earphones",
       "price": "Retail & Wholesale Available",
-      "desc": "Plug-and-play wired earphones with inline microphone and volume control.",
-      "photo": "images/earbuds-02.jpg"
+      "desc": "Wired in-ear earphones with braided cable and inline control.",
+      "photo": "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
     },
     {
-      "sku": "CB-201",
+      "sku": "WL-01",
+      "category": "wireless",
+      "name": "Wireless Over-Ear Headphones",
+      "price": "Retail & Wholesale Available",
+      "desc": "Over-ear wireless headphones with cushioned ear cups for comfort.",
+      "photo": "images/Gemini_Generated_Image_r641myr641myr641.jpeg"
+    },
+    {
+      "sku": "HB-01",
+      "category": "usb-hubs",
+      "name": "Multi-Port USB Hub",
+      "price": "Retail & Wholesale Available",
+      "desc": "Multi-port hub with HDMI, USB ports, card slots, and Ethernet.",
+      "photo": "images/Gemini_Generated_Image_v882czv882czv882.jpeg"
+    },
+    {
+      "sku": "CB-01",
       "category": "cables",
-      "name": "Braided USB-C Fast Charging Cable (6ft)",
+      "name": "Braided Charging & Data Cable",
       "price": "Retail & Wholesale Available",
-      "desc": "Reinforced daily charging and data sync cable for phones, tablets, and laptops.",
-      "photo": "images/cable-01.jpg"
+      "desc": "Durable braided cable for everyday charging and data sync.",
+      "photo": "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
     },
     {
-      "sku": "HB-301",
-      "category": "hubs",
-      "name": "4-Port USB 3.0 Hub",
+      "sku": "CP-01",
+      "category": "charging-power",
+      "name": "Digital Display Power Bank",
       "price": "Retail & Wholesale Available",
-      "desc": "Slim port expander for flash drives, mice, keyboards, and office peripherals.",
-      "photo": "images/hub-01.jpg"
+      "desc": "Portable power bank with digital percentage display and dual outputs.",
+      "photo": "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1.jpeg"
     },
     {
-      "sku": "PW-401",
-      "category": "power",
-      "name": "10,000mAh Slim Portable Power Bank",
+      "sku": "CP-02",
+      "category": "charging-power",
+      "name": "Multi-Port Wall Charger",
       "price": "Retail & Wholesale Available",
-      "desc": "Lightweight backup power bank with dual output ports for everyday carry.",
-      "photo": "images/power-01.jpg"
+      "desc": "Compact wall charger with multiple ports for daily charging.",
+      "photo": "images/Gemini_Generated_Image_yn7c7yyn7c7yyn7c.jpeg"
+    },
+    {
+      "sku": "PC-01",
+      "category": "phone-cases",
+      "name": "Protective Phone Case",
+      "price": "Retail & Wholesale Available",
+      "desc": "Everyday phone case with soft lining and raised edges.",
+      "photo": "images/Gemini_Generated_Image_4p8yyb4p8yyb4p8y.jpeg"
+    },
+    {
+      "sku": "PS-01",
+      "category": "phone-stands",
+      "name": "Adjustable Desktop Phone Stand",
+      "price": "Retail & Wholesale Available",
+      "desc": "Weighted desktop stand with adjustable viewing angle.",
+      "photo": "images/Gemini_Generated_Image_w1mjtw1mjtw1mjtw.jpeg"
+    },
+    {
+      "sku": "LT-01",
+      "category": "lighting",
+      "name": "Adjustable LED Desk Lamp",
+      "price": "Retail & Wholesale Available",
+      "desc": "Compact desk lamp with flexible arm for everyday workspace lighting.",
+      "photo": "images/Gemini_Generated_Image_mvrkeimvrkeimvrk.jpeg"
     }
   ]
 }
