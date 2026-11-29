@@ -71,9 +71,25 @@
       font-weight: 720;
     }
 
-    /* 首屏 Hero */
-    .hero { padding: 92px 0 88px; background: linear-gradient(180deg, #fff 0%, #fbfcfa 100%); }
+    /* 首屏 Hero（左文右图） */
+    .hero { padding: 76px 0 72px; background: linear-gradient(180deg, #fff 0%, #fbfcfa 100%); }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
     .hero-copy { max-width: 650px; color: var(--muted); font-size: 15px; line-height: 1.75; }
+    .hero-media {
+      background: var(--white);
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-media img {
+      width: 100%;
+      max-width: 380px;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
     .btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 20px; border-radius: 5px; font-size: 14px; font-weight: 650; border: 1px solid var(--green); cursor: pointer; background: white; color: var(--green-dark); }
     .btn.primary { color: white; background: var(--green); }
@@ -213,11 +229,12 @@
       .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 18px 22px 22px; background: white; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 16px; }
       .nav-links.open { display: flex; }
       .nav-cta { text-align: center; }
-      .hero { padding: 72px 0 66px; }
+      .hero { padding: 60px 0 56px; }
       h1 { font-size: 24px; letter-spacing: -.5px; }
       h2 { font-size: 20.5px; }
       section { padding: 60px 0; }
-      .about-grid, .product-grid, .wholesale-grid, .contact-grid { grid-template-columns: 1fr; gap: 20px; }
+      .about-grid, .hero-grid, .product-grid, .wholesale-grid, .contact-grid { grid-template-columns: 1fr; gap: 24px; }
+      .hero-media img { max-width: 280px; }
       .category-card { grid-template-columns: 1fr; }
       .cat-thumb { min-height: 160px; }
       .footer-row { align-items: flex-start; flex-direction: column; }
@@ -241,13 +258,18 @@
 
   <main>
     <section class="hero" id="home">
-      <div class="wrap">
-        <div class="eyebrow">Consumer Products &amp; Accessories</div>
-        <h1>Practical products.<br><span>Made for everyday needs.</span></h1>
-        <p class="hero-copy">Coconut Trade Inc. offers consumer products and electronic accessories for everyday use. Whether you are shopping for practical essentials or sourcing products for your business, explore our offerings or contact us to discuss wholesale opportunities.</p>
-        <div class="actions">
-          <a class="btn primary" href="#products">Explore Products</a>
-          <a class="btn secondary" href="#wholesale">Wholesale Inquiries</a>
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Consumer Products &amp; Accessories</div>
+          <h1>Practical products.<br><span>Made for everyday needs.</span></h1>
+          <p class="hero-copy">Coconut Trade Inc. offers consumer products and electronic accessories for everyday use. Whether you are shopping for practical essentials or sourcing products for your business, explore our offerings or contact us to discuss wholesale opportunities.</p>
+          <div class="actions">
+            <a class="btn primary" href="#products">Explore Products</a>
+            <a class="btn secondary" href="#wholesale">Wholesale Inquiries</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="images/coconut.jpeg" alt="Coconut Trade Inc.">
         </div>
       </div>
     </section>
@@ -357,67 +379,67 @@
           slug: "bone-conduction-earphones",
           name: "Bone Conduction Earphones",
           desc: "Bone conduction earphones for open-ear listening and everyday wear.",
-          cover: "images/Gemini_Generated_Image_hq4soxhq4soxhq4s.jpeg"
+          cover: "images/bone.jpeg"
         },
         {
           slug: "wireless-earphones",
           name: "Wireless Earphones",
           desc: "Everyday wireless Bluetooth earphones for calls, commuting, and audio.",
-          cover: ""
+          cover: "images/wirelessearbuds.jpeg"
         },
         {
           slug: "over-ear-headphones",
           name: "Over-Ear Headphones",
           desc: "Over-ear headphones with cushioned ear cups for extended listening comfort.",
-          cover: "images/Gemini_Generated_Image_r641myr641myr641_2.jpeg"
+          cover: "images/overear.jpeg"
         },
         {
           slug: "wired-earphones",
           name: "Wired Earphones",
           desc: "Wired earphones for direct plug-and-play audio and calls.",
-          cover: "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
+          cover: "images/wired.jpeg"
         },
         {
           slug: "usb-hubs",
           name: "USB Hubs",
           desc: "Multi-port USB hubs for expanding ports on laptops and desktops.",
-          cover: "images/Gemini_Generated_Image_v882czv882czv882.jpeg"
+          cover: "images/usbhub.jpeg"
         },
         {
           slug: "power-banks",
           name: "Power Banks",
           desc: "Portable power banks for everyday charging on the go.",
-          cover: "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1_2.jpeg"
+          cover: "images/powerbank.jpeg"
         },
         {
           slug: "chargers",
           name: "Chargers",
           desc: "Wall chargers and power adapters for everyday device charging.",
-          cover: "images/Gemini_Generated_Image_yn7c7yyn7c7yyn7c.jpeg"
+          cover: "images/charger.jpeg"
         },
         {
           slug: "cables",
           name: "Cables",
           desc: "Charging and data cables for everyday device connections.",
-          cover: "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
+          cover: "images/cable.jpeg"
         },
         {
           slug: "phone-cases",
           name: "Phone Cases",
           desc: "Protective phone cases for daily drop and scratch protection.",
-          cover: "images/Gemini_Generated_Image_4p8yyb4p8yyb4p8y.jpeg"
+          cover: "images/case.jpeg"
         },
         {
           slug: "phone-stands",
           name: "Phone Stands",
           desc: "Desktop stands for hands-free phone viewing and desk setups.",
-          cover: "images/Gemini_Generated_Image_w1mjtw1mjtw1mjtw.jpeg"
+          cover: "images/stand.jpeg"
         },
         {
           slug: "led-light",
           name: "LED Light",
           desc: "Compact LED lights for everyday indoor, cabinet, and workspace illumination.",
-          cover: "images/Gemini_Generated_Image_mvrkeimvrkeimvrk.jpeg"
+          cover: "images/ledlight.jpeg"
         }
       ],
       products: [
