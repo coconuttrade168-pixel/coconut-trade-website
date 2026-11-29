@@ -40,19 +40,19 @@
       "slug": "chargers",
       "name": "Chargers",
       "desc": "Wall chargers and power adapters for everyday device charging.",
-      "cover": "images/Gemini_Generated_Image_yn7c7yyn7c7yyn7c.jpeg"
+      "cover": "images/charger.jpeg"
     },
     {
       "slug": "cables",
       "name": "Cables",
       "desc": "Charging and data cables for everyday device connections.",
-      "cover": "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
+      "cover": "images/cable.jpeg"
     },
     {
       "slug": "phone-cases",
       "name": "Phone Cases",
       "desc": "Protective phone cases for daily drop and scratch protection.",
-      "cover": "images/Gemini_Generated_Image_4p8yyb4p8yyb4p8y.jpeg"
+      "cover": "images/case.jpeg"
     },
     {
       "slug": "phone-stands",
