@@ -58,13 +58,13 @@
       "slug": "phone-stands",
       "name": "Phone Stands",
       "desc": "Desktop stands for hands-free phone viewing and desk setups.",
-      "cover": "images/Gemini_Generated_Image_w1mjtw1mjtw1mjtw.jpeg"
+      "cover": "images/stand.jpeg"
     },
     {
       "slug": "led-light",
       "name": "LED Light",
       "desc": "Compact LED lights for everyday indoor, cabinet, and workspace illumination.",
-      "cover": "images/Gemini_Generated_Image_mvrkeimvrkeimvrk.jpeg"
+      "cover": "images/ledlight.jpeg"
     }
   ],
   "products": [
