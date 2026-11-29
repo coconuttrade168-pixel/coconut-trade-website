@@ -28,7 +28,7 @@
       "slug": "usb-hubs",
       "name": "USB Hubs",
       "desc": "Multi-port USB hubs for expanding ports on laptops and desktops.",
-      "cover": "images/images/usbhub.jpeg"
+      "cover": "images/usbhub.jpeg"
     },
     {
       "slug": "power-banks",
