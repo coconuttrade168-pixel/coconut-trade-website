@@ -175,7 +175,33 @@
     }
     .product-title { margin: 0 0 8px; font-size: 17px; line-height: 1.35; }
     .product-desc { margin: 0 0 14px; color: var(--muted); font-size: 14px; line-height: 1.6; }
-    .product-price { font-size: 14.5px; font-weight: 700; color: var(--ink); margin-bottom: 16px; }
+
+    /* 库存与报价状态颜色区分 */
+    .status-wrap { margin-bottom: 16px; }
+    .status-badge {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 700;
+      line-height: 1.4;
+      padding: 4px 10px;
+      border-radius: 5px;
+    }
+    .status-stock {
+      background: #e6f3ec;
+      color: #1f5c3d;
+      border: 1px solid #b9dec9;
+    }
+    .status-quote {
+      background: #fef2e4;
+      color: #964800;
+      border: 1px solid #f5cfa3;
+    }
+    .status-neutral {
+      background: var(--pale);
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+
     .product-foot {
       margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line);
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
@@ -505,10 +531,26 @@
         {
           sku: "HB-01",
           category: "usb-hubs",
-          name: "Multi-Port USB Hub",
-          price: "Retail & Wholesale Available",
-          desc: "Multi-port hub with HDMI, USB ports, card slots, and Ethernet.",
-          photo: "images/Gemini_Generated_Image_v882czv882czv882.jpeg"
+          name: "7-Port USB 3.0 Hub with Individual Switches",
+          price: "In Stock · Retail & Wholesale",
+          desc: "Black 7-port USB 3.0 hub featuring individual power switches and LED status indicators for desktop and accessory control.",
+          photo: "images/7ports.png"
+        },
+        {
+          sku: "HB-02",
+          category: "usb-hubs",
+          name: "Aluminum Multi-Port Hub & Card Reader",
+          price: "In Stock · Retail & Wholesale",
+          desc: "Silver aluminum hub with USB ports, card slots, and a dual USB-C / USB-A connector cable for everyday expansion.",
+          photo: "images/8portsss.png"
+        },
+        {
+          sku: "HB-03",
+          category: "usb-hubs",
+          name: "Slim Multi-Port USB Hub",
+          price: "In Stock · Retail & Wholesale",
+          desc: "Slim metallic multi-port USB hub with an integrated dual USB-C / USB-A cable for laptops and workspaces.",
+          photo: "images/7portss.png"
         },
         {
           sku: "PB-01",
@@ -588,6 +630,18 @@
         .replace(/"/g, "&quot;");
     }
 
+    function getStatusStyle(priceText) {
+      const raw = String(priceText || "").trim();
+      const lower = raw.toLowerCase();
+      if (lower.includes("in stock")) {
+        return { badgeClass: "status-stock", ctaLabel: "Inquire About Item →" };
+      }
+      if (lower.includes("quote") || lower.includes("quotate")) {
+        return { badgeClass: "status-quote", ctaLabel: "Request a Quote →" };
+      }
+      return { badgeClass: "status-neutral", ctaLabel: "Inquire About Item →" };
+    }
+
     function openCategory(slug, pushHash = true) {
       selectedCategorySlug = slug;
       if (pushHash) {
@@ -643,7 +697,10 @@
                   ? `<img src="${escapeHtml(item.photo)}" alt="${escapeHtml(item.name)}" loading="lazy">`
                   : `<span class="no-photo">Photo Coming Soon</span>`;
                 const skuHtml = item.sku ? `<div class="product-sku">Model / SKU: ${escapeHtml(item.sku)}</div>` : "";
-                const priceHtml = item.price ? `<div class="product-price">${escapeHtml(item.price)}</div>` : "";
+                const statusInfo = getStatusStyle(item.price);
+                const priceHtml = item.price
+                  ? `<div class="status-wrap"><span class="status-badge ${statusInfo.badgeClass}">${escapeHtml(item.price)}</span></div>`
+                  : "";
 
                 return `
                   <article class="product-card">
@@ -654,7 +711,7 @@
                       <p class="product-desc">${escapeHtml(item.desc || "")}</p>
                       ${priceHtml}
                       <div class="product-foot">
-                        <a class="card-link" href="#contact" data-inquiry="${escapeHtml(item.name)}">Inquire About Item →</a>
+                        <a class="card-link" href="#contact" data-inquiry="${escapeHtml(item.name)}">${statusInfo.ctaLabel}</a>
                       </div>
                     </div>
                   </article>
