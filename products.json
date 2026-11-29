@@ -159,10 +159,18 @@
     {
       "sku": "CH-01",
       "category": "chargers",
-      "name": "Multi-Port Charger",
-      "price": "Retail & Wholesale Available",
-      "desc": "Compact charger with multiple ports for daily charging.",
-      "photo": "images/Gemini_Generated_Image_yn7c7yyn7c7yyn7c.jpeg"
+      "name": "Compact White Wall Charger Adapter",
+      "price": "In Stock · Retail & Wholesale",
+      "desc": "Compact white AC wall charger with two-prong plug for everyday device charging.",
+      "photo": "images/pw1.png"
+    },
+    {
+      "sku": "CH-02",
+      "category": "chargers",
+      "name": "48W Multi-Port USB & PD Fast Charger",
+      "price": "In Stock · Retail & Wholesale",
+      "desc": "White multi-port wall charger featuring Quick Charge 48W styling, a PD18W port, and multiple USB ports for daily charging.",
+      "photo": "images/pw2.png"
     },
     {
       "sku": "CB-01",
