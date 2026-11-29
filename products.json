@@ -4,7 +4,7 @@
       "slug": "bone-conduction-earphones",
       "name": "Bone Conduction Earphones",
       "desc": "Bone conduction earphones for open-ear listening and everyday wear.",
-      "cover": "images/Gemini_Generated_Image_hq4soxhq4soxhq4s.jpeg"
+      "cover": "images/bone.jpeg"
     },
     {
       "slug": "wireless-earphones",
@@ -22,7 +22,7 @@
       "slug": "wired-earphones",
       "name": "Wired Earphones",
       "desc": "Wired earphones for direct plug-and-play audio and calls.",
-      "cover": "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
+      "cover": "images/wired.jpeg"
     },
     {
       "slug": "usb-hubs",
