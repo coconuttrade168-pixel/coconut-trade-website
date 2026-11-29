@@ -71,10 +71,18 @@
     {
       "sku": "BC-01",
       "category": "bone-conduction-earphones",
-      "name": "Bone Conduction Earphones",
-      "price": "Retail & Wholesale Available",
-      "desc": "Lightweight wrap-around bone conduction earphones for daily use.",
-      "photo": "images/Gemini_Generated_Image_hq4soxhq4soxhq4s.jpeg"
+      "name": "Ear-Hook Wireless Earphones with Charging Case",
+      "price": "In Stock · Retail & Wholesale",
+      "desc": "Black ear-hook open-ear wireless earphones with a matching oval charging case for everyday wear and workouts.",
+      "photo": "images/wb2.jpg"
+    },
+    {
+      "sku": "BC-02",
+      "category": "bone-conduction-earphones",
+      "name": "Black & Gold Ear-Hook Open-Ear Headphones",
+      "price": "In Stock · Retail & Wholesale",
+      "desc": "Black ear-hook open-ear headphones with gold circular accent buttons for comfortable daily listening.",
+      "photo": "images/wb1.jpg"
     },
     {
       "sku": "WE-01",
@@ -98,7 +106,7 @@
       "name": "Transparent Case Digital Display Wireless Earbuds",
       "price": "In Stock · Retail & Wholesale",
       "desc": "Black stem-style in-ear wireless Bluetooth earbuds with a clear charging case and digital battery display.",
-      "photo": "images/we3.png"
+      "photo": "images/we3.jpg"
     },
     {
       "sku": "OE-01",
