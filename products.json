@@ -119,10 +119,10 @@
     {
       "sku": "WR-01",
       "category": "wired-earphones",
-      "name": "Wired In-Ear Earphones",
+      "name": "USB-C Wired Earphones with Inline Controls",
       "price": "Retail & Wholesale Available",
-      "desc": "Wired in-ear earphones with braided cable and inline control.",
-      "photo": "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
+      "desc": "White wired earphones with inline volume controls and a USB-C connector in a compact square case.",
+      "photo": "images/w1.png"
     },
     {
       "sku": "HB-01",
@@ -151,10 +151,10 @@
     {
       "sku": "PB-01",
       "category": "power-banks",
-      "name": "Digital Display Power Bank",
+      "name": "Magnetic Wireless Battery Pack",
       "price": "Retail & Wholesale Available",
-      "desc": "Portable power bank with digital percentage display and dual outputs.",
-      "photo": "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1_2.jpeg"
+      "desc": "Slim white magnetic battery pack for convenient everyday charging.",
+      "photo": "images/pb1.png"
     },
     {
       "sku": "CH-01",
