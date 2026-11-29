@@ -88,8 +88,11 @@
     /* About Us */
     .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: start; }
     .about-note { background: var(--pale); padding: 30px; border-radius: 7px; }
-    .about-note strong { display: block; font-size: 17px; margin-bottom: 8px; color: var(--ink); }
-    .about-note p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.65; }
+    .about-note strong { display: block; font-size: 17px; margin-bottom: 10px; color: var(--ink); }
+    .about-note p { margin: 0 0 8px; color: var(--muted); font-size: 14.5px; line-height: 1.65; }
+    .about-note p:last-child { margin-bottom: 0; }
+    .about-note a { color: var(--green-dark); font-weight: 500; }
+    .about-note a:hover { text-decoration: underline; }
 
     /* 两级产品目录样式 */
     .products { background: #fafbf9; }
@@ -257,8 +260,10 @@
           <p class="section-copy" style="margin-top:14px">We aim to make product sourcing simple through clear information, responsive communication, and flexible purchasing options.</p>
         </div>
         <div class="about-note">
-          <strong>For everyday customers and business buyers</strong>
-          <p>From individual product inquiries to wholesale discussions, we welcome conversations about your needs and how we may be able to help.</p>
+          <strong>Coconut Trade Inc</strong>
+          <p>Address: 1073 East 15th Street, Brooklyn NY 11230</p>
+          <p>Phone: <a href="tel:646-879-0150">646-879-0150</a></p>
+          <p>Email: <a href="mailto:coconuttrade168@gmail.com">coconuttrade168@gmail.com</a></p>
         </div>
       </div>
     </section>
@@ -338,7 +343,7 @@
   </footer>
 
   <script>
-    const BUSINESS_EMAIL = "";
+    const BUSINESS_EMAIL = "coconuttrade168@gmail.com";
     const menuBtn = document.getElementById("menuBtn");
     const navLinks = document.getElementById("navLinks");
     const messageField = document.getElementById("message");
