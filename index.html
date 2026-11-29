@@ -337,6 +337,11 @@
           <p class="section-copy" style="margin-top:18px;font-size:14px">Coconut Trade Inc.<br>United States</p>
         </div>
         <form class="contact-card" id="contactForm">
+          <input type="hidden" name="access_key" value="b6d4cc7a-233e-403a-a5ac-8ecb96ac381d">
+          <input type="hidden" name="subject" value="New Website Inquiry - Coconut Trade Inc.">
+          <input type="hidden" name="from_name" value="Coconut Trade Inc. Website">
+          <input type="checkbox" name="botcheck" style="display:none;">
+
           <label for="name">Name</label>
           <input id="name" name="name" autocomplete="name" required>
           <label for="email">Email</label>
@@ -345,8 +350,8 @@
           <input id="company" name="company" autocomplete="organization">
           <label for="message">How can we help?</label>
           <textarea id="message" name="message" required placeholder="Tell us what products or information you are looking for."></textarea>
-          <button class="btn primary" type="submit">Send Inquiry</button>
-          <p class="form-note">This starter form opens your email app. It does not store or transmit submissions on this website.</p>
+          <button class="btn primary" id="submitBtn" type="submit">Send Inquiry</button>
+          <p class="form-note" id="formStatus">Send us a message directly here and we will reply to your email.</p>
         </form>
       </div>
     </section>
@@ -735,27 +740,37 @@
     }
 
     document.getElementById("year").textContent = new Date().getFullYear();
-    document.getElementById("contactForm").addEventListener("submit", event => {
+    document.getElementById("contactForm").addEventListener("submit", async event => {
       event.preventDefault();
-      const form = new FormData(event.currentTarget);
-      const subject = encodeURIComponent("Website Inquiry - Coconut Trade Inc.");
-      const body = encodeURIComponent(
-        "Name: " + form.get("name") + "\n" +
-        "Email: " + form.get("email") + "\n" +
-        "Company / Store: " + (form.get("company") || "Not provided") + "\n\n" +
-        "Message:\n" + form.get("message")
-      );
-      if (BUSINESS_EMAIL.trim()) {
-        window.location.href = "mailto:" + BUSINESS_EMAIL.trim() + "?subject=" + subject + "&body=" + body;
-      } else {
-        const file = new Blob([decodeURIComponent(body.replace(/\+/g, " "))], {type: "text/plain;charset=utf-8"});
-        const url = URL.createObjectURL(file);
-        const link = document.createElement("a");
-        link.href = url;
-        link.download = "coconut-trade-inquiry.txt";
-        link.click();
-        URL.revokeObjectURL(url);
-        alert("Your inquiry has been prepared as a text file. Please add your business email address in the website code to enable email submission.");
+      const formEl = event.currentTarget;
+      const submitBtn = document.getElementById("submitBtn");
+      const formStatus = document.getElementById("formStatus");
+      const formData = new FormData(formEl);
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending...";
+      formStatus.style.color = "#5e6a63";
+      formStatus.textContent = "Sending your inquiry...";
+
+      try {
+        const res = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          body: formData
+        });
+        const result = await res.json();
+        if (result.success) {
+          formStatus.style.color = "#315b45";
+          formStatus.textContent = "Thank you! Your inquiry has been sent. We will get back to you soon.";
+          formEl.reset();
+        } else {
+          throw new Error(result.message || "Submission failed");
+        }
+      } catch (err) {
+        formStatus.style.color = "#b42318";
+        formStatus.textContent = "Unable to send right now. Please email us directly at " + BUSINESS_EMAIL + ".";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Send Inquiry";
       }
     });
 
