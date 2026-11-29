@@ -9,7 +9,7 @@
   <style>
     :root {
       --ink: #202923;
-      --muted: #68736c;
+      --muted: #5e6a63;
       --green: #47765d;
       --green-dark: #315b45;
       --pale: #f3f6f2;
@@ -22,44 +22,74 @@
     body {
       margin: 0; color: var(--ink); background: var(--white);
       font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.6;
+      font-size: 15px;
+      line-height: 1.7;
     }
     a { color: inherit; text-decoration: none; }
     .wrap { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+
+    /* 顶部导航栏 */
     header {
-      position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.94);
+      position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.95);
       backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
     }
-    .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .nav { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .wordmark {
-      font-size: clamp(25px, 3vw, 31px);
+      font-size: clamp(26px, 3.2vw, 32px);
       font-weight: 800;
       letter-spacing: -.7px;
       white-space: nowrap;
       color: var(--ink);
     }
-    .nav-links { display: flex; align-items: center; gap: 30px; font-size: 13px; color: #536057; }
+    .nav-links { display: flex; align-items: center; gap: 28px; font-size: 14px; font-weight: 500; color: #4a574f; }
     .nav-links a:hover, .footer-links a:hover { color: var(--green); }
-    .nav-cta { color: white !important; background: var(--green); padding: 10px 17px; border-radius: 5px; }
-    .menu-btn { display: none; border: 1px solid var(--line); background: white; border-radius: 5px; padding: 8px 11px; color: var(--ink); }
-    .hero { padding: 104px 0 98px; background: linear-gradient(180deg, #fff 0%, #fbfcfa 100%); }
-    .eyebrow { color: var(--green); font-size: 11px; font-weight: 750; letter-spacing: 2px; text-transform: uppercase; }
-    h1 { max-width: 720px; margin: 16px 0 20px; font-size: clamp(32px, 4.4vw, 48px); line-height: 1.15; letter-spacing: -1.8px; font-weight: 720; }
+    .nav-cta { color: white !important; background: var(--green); padding: 10px 18px; border-radius: 5px; font-weight: 600; }
+    .menu-btn { display: none; border: 1px solid var(--line); background: white; border-radius: 5px; padding: 8px 12px; font-size: 14px; color: var(--ink); }
+
+    /* 统一的板块标签与大标题层级 */
+    .eyebrow {
+      color: var(--green);
+      font-size: 12.5px;
+      font-weight: 750;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 720px;
+      margin: 14px 0 18px;
+      font-size: clamp(20px, 2.3vw, 24px);
+      line-height: 1.3;
+      letter-spacing: -.5px;
+      font-weight: 750;
+    }
     h1 span { color: var(--green); }
-    .hero-copy { max-width: 650px; color: var(--muted); font-size: 16px; line-height: 1.8; }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 18px; border-radius: 5px; font-size: 13px; font-weight: 650; border: 1px solid var(--green); cursor: pointer; background: white; color: var(--green-dark); }
+    h2 {
+      margin: 10px 0 12px;
+      font-size: clamp(18px, 2vw, 21px);
+      line-height: 1.32;
+      letter-spacing: -.4px;
+      font-weight: 720;
+    }
+
+    /* 首屏 Hero */
+    .hero { padding: 92px 0 88px; background: linear-gradient(180deg, #fff 0%, #fbfcfa 100%); }
+    .hero-copy { max-width: 650px; color: var(--muted); font-size: 15px; line-height: 1.75; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 20px; border-radius: 5px; font-size: 14px; font-weight: 650; border: 1px solid var(--green); cursor: pointer; background: white; color: var(--green-dark); }
     .btn.primary { color: white; background: var(--green); }
     .btn.primary:hover, .nav-cta:hover { background: var(--green-dark); }
     .btn.secondary:hover { background: var(--pale); }
-    section { padding: 82px 0; }
+
+    /* 通用区块 */
+    section { padding: 78px 0; }
     .section-head { max-width: 650px; margin-bottom: 32px; }
-    h2 { margin: 8px 0 10px; font-size: clamp(29px, 4vw, 42px); line-height: 1.2; letter-spacing: -1.5px; }
-    .section-copy { color: var(--muted); margin: 0; }
-    .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 70px; align-items: start; }
+    .section-copy { color: var(--muted); font-size: 15px; margin: 0; line-height: 1.7; }
+
+    /* About Us */
+    .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: start; }
     .about-note { background: var(--pale); padding: 30px; border-radius: 7px; }
-    .about-note strong { display: block; font-size: 18px; margin-bottom: 8px; }
-    .about-note p { margin: 0; color: var(--muted); font-size: 14px; }
+    .about-note strong { display: block; font-size: 17px; margin-bottom: 8px; color: var(--ink); }
+    .about-note p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.65; }
 
     /* 两级产品目录样式 */
     .products { background: #fafbf9; }
@@ -84,12 +114,12 @@
       margin-bottom: 8px;
     }
     .cat-count {
-      font-size: 11px; font-weight: 700; color: var(--green); background: var(--pale);
-      padding: 3px 9px; border-radius: 999px;
+      font-size: 12px; font-weight: 700; color: var(--green); background: var(--pale);
+      padding: 3px 10px; border-radius: 999px;
     }
-    .cat-body h3 { margin: 0 0 8px; font-size: 20px; letter-spacing: -.4px; color: var(--ink); }
-    .cat-body p { margin: 0 0 14px; color: var(--muted); font-size: 13.5px; line-height: 1.55; }
-    .cat-cta { font-size: 13px; font-weight: 650; color: var(--green); }
+    .cat-body h3 { margin: 0 0 8px; font-size: 17.5px; font-weight: 700; letter-spacing: -.3px; color: var(--ink); }
+    .cat-body p { margin: 0 0 14px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+    .cat-cta { font-size: 13.5px; font-weight: 650; color: var(--green); }
     .category-card:hover .cat-cta { color: var(--green-dark); }
 
     /* 分类详情页（进入某个大分类后显示） */
@@ -100,11 +130,11 @@
     .back-btn {
       display: inline-flex; align-items: center; gap: 6px; padding: 9px 15px;
       border: 1px solid var(--line); border-radius: 5px; background: white;
-      font-size: 13px; font-weight: 650; color: var(--ink); cursor: pointer;
+      font-size: 13.5px; font-weight: 650; color: var(--ink); cursor: pointer;
     }
     .back-btn:hover { border-color: var(--green); color: var(--green); }
-    .detail-title-wrap h3 { margin: 0; font-size: 24px; letter-spacing: -.5px; }
-    .detail-title-wrap p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .detail-title-wrap h3 { margin: 0; font-size: 20px; letter-spacing: -.4px; }
+    .detail-title-wrap p { margin: 4px 0 0; font-size: 14.5px; color: var(--muted); }
 
     .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
     .product-card {
@@ -117,49 +147,55 @@
       display: flex; align-items: center; justify-content: center;
     }
     .product-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .no-photo { color: var(--muted); font-size: 12px; font-weight: 600; }
+    .no-photo { color: var(--muted); font-size: 12.5px; font-weight: 600; }
     .product-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
     .product-sku {
-      font-size: 11px; font-weight: 700; color: var(--green); text-transform: uppercase;
+      font-size: 11.5px; font-weight: 700; color: var(--green); text-transform: uppercase;
       letter-spacing: .6px; margin-bottom: 6px;
     }
-    .product-title { margin: 0 0 8px; font-size: 18px; line-height: 1.3; }
-    .product-desc { margin: 0 0 14px; color: var(--muted); font-size: 13.5px; line-height: 1.6; }
-    .product-price { font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 16px; }
+    .product-title { margin: 0 0 8px; font-size: 17px; line-height: 1.35; }
+    .product-desc { margin: 0 0 14px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+    .product-price { font-size: 14.5px; font-weight: 700; color: var(--ink); margin-bottom: 16px; }
     .product-foot {
       margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line);
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
-    .card-link { font-size: 13px; font-weight: 650; color: var(--green); }
+    .card-link { font-size: 13.5px; font-weight: 650; color: var(--green); }
     .card-link:hover { color: var(--green-dark); }
     .empty-catalog {
       border: 1px dashed #cbd5cb; border-radius: 8px; padding: 48px 24px;
       text-align: center; background: white;
     }
     .empty-catalog h3 { margin: 0 0 8px; font-size: 18px; }
-    .empty-catalog p { margin: 0; color: var(--muted); font-size: 14px; }
+    .empty-catalog p { margin: 0; color: var(--muted); font-size: 14.5px; }
 
+    /* Wholesale */
     .wholesale-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 55px; align-items: center; }
-    .wholesale-panel { background: var(--pale); padding: 36px; border-radius: 7px; }
-    .wholesale-panel ul { padding-left: 19px; margin: 16px 0 0; color: #536057; font-size: 14px; }
+    .wholesale-panel { background: var(--pale); padding: 34px; border-radius: 7px; }
+    .wholesale-panel strong { display: block; font-size: 17px; color: var(--ink); }
+    .wholesale-panel ul { padding-left: 19px; margin: 14px 0 0; color: #4a574f; font-size: 14.5px; }
     .wholesale-panel li { padding: 5px 0; }
+
+    /* Contact */
     .contact { background: #fafbf9; }
-    .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 65px; }
+    .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 60px; }
     .contact-card { background: white; border: 1px solid var(--line); border-radius: 7px; padding: 28px; }
-    .contact-card label { display: block; font-size: 12px; font-weight: 650; margin: 13px 0 6px; }
+    .contact-card label { display: block; font-size: 13px; font-weight: 650; margin: 13px 0 6px; }
     .contact-card input, .contact-card textarea {
       width: 100%; border: 1px solid #dfe5df; border-radius: 4px; padding: 12px;
-      font: inherit; font-size: 14px; background: white; color: var(--ink);
+      font: inherit; font-size: 14.5px; background: white; color: var(--ink);
     }
     .contact-card textarea { min-height: 112px; resize: vertical; }
     .contact-card input:focus, .contact-card textarea:focus { outline: 2px solid #b8cdbd; border-color: var(--green); }
     .contact-card button { margin-top: 18px; }
-    .form-note { color: var(--muted); font-size: 11px; margin: 12px 0 0; }
+    .form-note { color: var(--muted); font-size: 12px; margin: 12px 0 0; }
+
+    /* Footer */
     footer { padding: 32px 0; border-top: 1px solid var(--line); }
     .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .footer-wordmark { font-size: 19px; font-weight: 750; letter-spacing: -.45px; }
-    .footer-small { color: var(--muted); font-size: 11px; }
-    .footer-links { display: flex; gap: 20px; color: #536057; font-size: 12px; }
+    .footer-wordmark { font-size: 20px; font-weight: 750; letter-spacing: -.45px; }
+    .footer-small { color: var(--muted); font-size: 12px; }
+    .footer-links { display: flex; gap: 20px; color: #536057; font-size: 13px; }
 
     @media (max-width: 960px) {
       .category-grid { grid-template-columns: 1fr; }
@@ -168,15 +204,15 @@
     @media (max-width: 760px) {
       .wrap { width: min(100% - 36px, var(--max)); }
       .nav { min-height: 68px; }
-      .wordmark { font-size: 22px; }
+      .wordmark { font-size: 23px; }
       .menu-btn { display: block; }
       .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 18px 22px 22px; background: white; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 16px; }
       .nav-links.open { display: flex; }
       .nav-cta { text-align: center; }
-      .hero { padding: 76px 0 70px; }
-      h1 { letter-spacing: -1.2px; }
-      .hero-copy { font-size: 15px; }
-      section { padding: 64px 0; }
+      .hero { padding: 72px 0 66px; }
+      h1 { font-size: 19px; letter-spacing: -.4px; }
+      h2 { font-size: 17.5px; }
+      section { padding: 60px 0; }
       .about-grid, .product-grid, .wholesale-grid, .contact-grid { grid-template-columns: 1fr; gap: 20px; }
       .category-card { grid-template-columns: 1fr; }
       .cat-thumb { min-height: 160px; }
@@ -235,7 +271,6 @@
           <p class="section-copy">Select a product category below to view available models, photos, and inquiry details.</p>
         </div>
 
-        <!-- 动态渲染区：默认显示大分类卡片，点进某个分类后显示该分类全部商品 -->
         <div id="catalogContainer">
           <div class="empty-catalog">
             <h3>Loading catalog...</h3>
@@ -271,7 +306,7 @@
           <div class="eyebrow">Contact</div>
           <h2>Let's talk about what you need.</h2>
           <p class="section-copy">Have a product question or wholesale inquiry? Send us a message and include a few details so we can better understand your request.</p>
-          <p class="section-copy" style="margin-top:18px;font-size:13px">Coconut Trade Inc.<br>United States</p>
+          <p class="section-copy" style="margin-top:18px;font-size:14px">Coconut Trade Inc.<br>United States</p>
         </div>
         <form class="contact-card" id="contactForm">
           <label for="name">Name</label>
@@ -310,6 +345,167 @@
     const catalogContainer = document.getElementById("catalogContainer");
     const productsSection = document.getElementById("products");
 
+    const FALLBACK_CATALOG = {
+      categories: [
+        {
+          slug: "bone-conduction-earphones",
+          name: "Bone Conduction Earphones",
+          desc: "Bone conduction earphones for open-ear listening and everyday wear.",
+          cover: "images/Gemini_Generated_Image_hq4soxhq4soxhq4s.jpeg"
+        },
+        {
+          slug: "wireless-earphones",
+          name: "Wireless Earphones",
+          desc: "Everyday wireless Bluetooth earphones for calls, commuting, and audio.",
+          cover: ""
+        },
+        {
+          slug: "over-ear-headphones",
+          name: "Over-Ear Headphones",
+          desc: "Over-ear headphones with cushioned ear cups for extended listening comfort.",
+          cover: "images/Gemini_Generated_Image_r641myr641myr641_2.jpeg"
+        },
+        {
+          slug: "wired-earphones",
+          name: "Wired Earphones",
+          desc: "Wired earphones for direct plug-and-play audio and calls.",
+          cover: "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
+        },
+        {
+          slug: "usb-hubs",
+          name: "USB Hubs",
+          desc: "Multi-port USB hubs for expanding ports on laptops and desktops.",
+          cover: "images/Gemini_Generated_Image_v882czv882czv882.jpeg"
+        },
+        {
+          slug: "power-banks",
+          name: "Power Banks",
+          desc: "Portable power banks for everyday charging on the go.",
+          cover: "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1_2.jpeg"
+        },
+        {
+          slug: "chargers",
+          name: "Chargers",
+          desc: "Wall chargers and power adapters for everyday device charging.",
+          cover: "images/Gemini_Generated_Image_yn7c7yyn7c7yyn7c.jpeg"
+        },
+        {
+          slug: "cables",
+          name: "Cables",
+          desc: "Charging and data cables for everyday device connections.",
+          cover: "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
+        },
+        {
+          slug: "phone-cases",
+          name: "Phone Cases",
+          desc: "Protective phone cases for daily drop and scratch protection.",
+          cover: "images/Gemini_Generated_Image_4p8yyb4p8yyb4p8y.jpeg"
+        },
+        {
+          slug: "phone-stands",
+          name: "Phone Stands",
+          desc: "Desktop stands for hands-free phone viewing and desk setups.",
+          cover: "images/Gemini_Generated_Image_w1mjtw1mjtw1mjtw.jpeg"
+        },
+        {
+          slug: "led-light",
+          name: "LED Light",
+          desc: "Compact LED lights for everyday indoor, cabinet, and workspace illumination.",
+          cover: "images/Gemini_Generated_Image_mvrkeimvrkeimvrk.jpeg"
+        }
+      ],
+      products: [
+        {
+          sku: "BC-01",
+          category: "bone-conduction-earphones",
+          name: "Bone Conduction Earphones",
+          price: "Retail & Wholesale Available",
+          desc: "Lightweight wrap-around bone conduction earphones for daily use.",
+          photo: "images/Gemini_Generated_Image_hq4soxhq4soxhq4s.jpeg"
+        },
+        {
+          sku: "WE-01",
+          category: "wireless-earphones",
+          name: "Wireless Bluetooth Earphones",
+          price: "Retail & Wholesale Available",
+          desc: "Compact wireless Bluetooth earphones for everyday listening and calls.",
+          photo: ""
+        },
+        {
+          sku: "OE-01",
+          category: "over-ear-headphones",
+          name: "Over-Ear Headphones",
+          price: "Retail & Wholesale Available",
+          desc: "Over-ear headphones with cushioned ear cups for comfort.",
+          photo: "images/Gemini_Generated_Image_r641myr641myr641_2.jpeg"
+        },
+        {
+          sku: "WR-01",
+          category: "wired-earphones",
+          name: "Wired In-Ear Earphones",
+          price: "Retail & Wholesale Available",
+          desc: "Wired in-ear earphones with braided cable and inline control.",
+          photo: "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
+        },
+        {
+          sku: "HB-01",
+          category: "usb-hubs",
+          name: "Multi-Port USB Hub",
+          price: "Retail & Wholesale Available",
+          desc: "Multi-port hub with HDMI, USB ports, card slots, and Ethernet.",
+          photo: "images/Gemini_Generated_Image_v882czv882czv882.jpeg"
+        },
+        {
+          sku: "PB-01",
+          category: "power-banks",
+          name: "Digital Display Power Bank",
+          price: "Retail & Wholesale Available",
+          desc: "Portable power bank with digital percentage display and dual outputs.",
+          photo: "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1_2.jpeg"
+        },
+        {
+          sku: "CH-01",
+          category: "chargers",
+          name: "Multi-Port Charger",
+          price: "Retail & Wholesale Available",
+          desc: "Compact charger with multiple ports for daily charging.",
+          photo: "images/Gemini_Generated_Image_yn7c7yyn7c7yyn7c.jpeg"
+        },
+        {
+          sku: "CB-01",
+          category: "cables",
+          name: "Braided Charging & Data Cable",
+          price: "Retail & Wholesale Available",
+          desc: "Durable braided cable for everyday charging and data sync.",
+          photo: "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
+        },
+        {
+          sku: "PC-01",
+          category: "phone-cases",
+          name: "Protective Phone Case",
+          price: "Retail & Wholesale Available",
+          desc: "Everyday phone case with soft lining and raised edges.",
+          photo: "images/Gemini_Generated_Image_4p8yyb4p8yyb4p8y.jpeg"
+        },
+        {
+          sku: "PS-01",
+          category: "phone-stands",
+          name: "Adjustable Desktop Phone Stand",
+          price: "Retail & Wholesale Available",
+          desc: "Weighted desktop stand with adjustable viewing angle.",
+          photo: "images/Gemini_Generated_Image_w1mjtw1mjtw1mjtw.jpeg"
+        },
+        {
+          sku: "LL-01",
+          category: "led-light",
+          name: "LED Light",
+          price: "Retail & Wholesale Available",
+          desc: "Compact LED light for practical everyday lighting.",
+          photo: "images/Gemini_Generated_Image_mvrkeimvrkeimvrk.jpeg"
+        }
+      ]
+    };
+
     let catalogData = { categories: [], products: [] };
     let selectedCategorySlug = null;
 
@@ -322,7 +518,6 @@
       menuBtn.setAttribute("aria-expanded", "false");
     }));
 
-    // 点击导航栏 Products 时回到大分类总览
     document.getElementById("navProductsLink").addEventListener("click", () => {
       if (selectedCategorySlug) {
         selectedCategorySlug = null;
@@ -380,7 +575,6 @@
     function renderCatalogView() {
       const { categories, products } = catalogData;
 
-      // 视图 2：已选中某个大分类 -> 展示该分类下的全部商品
       if (selectedCategorySlug) {
         const catObj = categories.find(c => c.slug === selectedCategorySlug);
         const catName = catObj ? catObj.name : selectedCategorySlug;
@@ -433,7 +627,6 @@
         return;
       }
 
-      // 视图 1：默认展示所有大分类卡片
       if (!categories.length) {
         catalogContainer.innerHTML = `
           <div class="empty-catalog">
@@ -480,29 +673,36 @@
       });
     }
 
+    function applyCatalogData(data) {
+      const hasCategories = Array.isArray(data && data.categories) && data.categories.length > 0;
+      const hasProducts = Array.isArray(data && data.products);
+      if (hasCategories && hasProducts) {
+        catalogData = {
+          categories: data.categories,
+          products: data.products
+        };
+      } else {
+        catalogData = {
+          categories: FALLBACK_CATALOG.categories,
+          products: FALLBACK_CATALOG.products
+        };
+      }
+
+      const hash = window.location.hash || "";
+      if (hash.startsWith("#products-")) {
+        selectedCategorySlug = decodeURIComponent(hash.replace("#products-", ""));
+      }
+      renderCatalogView();
+    }
+
     async function initCatalog() {
       try {
         const res = await fetch("./products.json", { cache: "no-store" });
         if (!res.ok) throw new Error("Failed to fetch products.json");
         const data = await res.json();
-        catalogData = {
-          categories: Array.isArray(data.categories) ? data.categories : [],
-          products: Array.isArray(data.products) ? data.products : []
-        };
-
-        // 如果地址栏直接带了 #products-earbuds 这类分类锚点，自动进入该分类
-        const hash = window.location.hash || "";
-        if (hash.startsWith("#products-")) {
-          selectedCategorySlug = decodeURIComponent(hash.replace("#products-", ""));
-        }
-        renderCatalogView();
+        applyCatalogData(data);
       } catch (err) {
-        catalogContainer.innerHTML = `
-          <div class="empty-catalog">
-            <h3>Catalog is being updated</h3>
-            <p>Please contact us directly for product availability and wholesale details.</p>
-          </div>
-        `;
+        applyCatalogData(FALLBACK_CATALOG);
       }
     }
 
