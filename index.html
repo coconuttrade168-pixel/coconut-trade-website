@@ -346,6 +346,167 @@
     const catalogContainer = document.getElementById("catalogContainer");
     const productsSection = document.getElementById("products");
 
+    const FALLBACK_CATALOG = {
+      categories: [
+        {
+          slug: "bone-conduction-earphones",
+          name: "Bone Conduction Earphones",
+          desc: "Bone conduction earphones for open-ear listening and everyday wear.",
+          cover: "images/Gemini_Generated_Image_hq4soxhq4soxhq4s.jpeg"
+        },
+        {
+          slug: "wireless-earphones",
+          name: "Wireless Earphones",
+          desc: "Everyday wireless Bluetooth earphones for calls, commuting, and audio.",
+          cover: ""
+        },
+        {
+          slug: "over-ear-headphones",
+          name: "Over-Ear Headphones",
+          desc: "Over-ear headphones with cushioned ear cups for extended listening comfort.",
+          cover: "images/Gemini_Generated_Image_r641myr641myr641_2.jpeg"
+        },
+        {
+          slug: "wired-earphones",
+          name: "Wired Earphones",
+          desc: "Wired earphones for direct plug-and-play audio and calls.",
+          cover: "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
+        },
+        {
+          slug: "usb-hubs",
+          name: "USB Hubs",
+          desc: "Multi-port USB hubs for expanding ports on laptops and desktops.",
+          cover: "images/Gemini_Generated_Image_v882czv882czv882.jpeg"
+        },
+        {
+          slug: "power-banks",
+          name: "Power Banks",
+          desc: "Portable power banks for everyday charging on the go.",
+          cover: "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1_2.jpeg"
+        },
+        {
+          slug: "chargers",
+          name: "Chargers",
+          desc: "Wall chargers and power adapters for everyday device charging.",
+          cover: "images/Gemini_Generated_Image_yn7c7yyn7c7yyn7c.jpeg"
+        },
+        {
+          slug: "cables",
+          name: "Cables",
+          desc: "Charging and data cables for everyday device connections.",
+          cover: "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
+        },
+        {
+          slug: "phone-cases",
+          name: "Phone Cases",
+          desc: "Protective phone cases for daily drop and scratch protection.",
+          cover: "images/Gemini_Generated_Image_4p8yyb4p8yyb4p8y.jpeg"
+        },
+        {
+          slug: "phone-stands",
+          name: "Phone Stands",
+          desc: "Desktop stands for hands-free phone viewing and desk setups.",
+          cover: "images/Gemini_Generated_Image_w1mjtw1mjtw1mjtw.jpeg"
+        },
+        {
+          slug: "led-light",
+          name: "LED Light",
+          desc: "Compact LED lights for everyday indoor, cabinet, and workspace illumination.",
+          cover: "images/Gemini_Generated_Image_mvrkeimvrkeimvrk.jpeg"
+        }
+      ],
+      products: [
+        {
+          sku: "BC-01",
+          category: "bone-conduction-earphones",
+          name: "Bone Conduction Earphones",
+          price: "Retail & Wholesale Available",
+          desc: "Lightweight wrap-around bone conduction earphones for daily use.",
+          photo: "images/Gemini_Generated_Image_hq4soxhq4soxhq4s.jpeg"
+        },
+        {
+          sku: "WE-01",
+          category: "wireless-earphones",
+          name: "Wireless Bluetooth Earphones",
+          price: "Retail & Wholesale Available",
+          desc: "Compact wireless Bluetooth earphones for everyday listening and calls.",
+          photo: ""
+        },
+        {
+          sku: "OE-01",
+          category: "over-ear-headphones",
+          name: "Over-Ear Headphones",
+          price: "Retail & Wholesale Available",
+          desc: "Over-ear headphones with cushioned ear cups for comfort.",
+          photo: "images/Gemini_Generated_Image_r641myr641myr641_2.jpeg"
+        },
+        {
+          sku: "WR-01",
+          category: "wired-earphones",
+          name: "Wired In-Ear Earphones",
+          price: "Retail & Wholesale Available",
+          desc: "Wired in-ear earphones with braided cable and inline control.",
+          photo: "images/Gemini_Generated_Image_klzt66klzt66klzt.jpeg"
+        },
+        {
+          sku: "HB-01",
+          category: "usb-hubs",
+          name: "Multi-Port USB Hub",
+          price: "Retail & Wholesale Available",
+          desc: "Multi-port hub with HDMI, USB ports, card slots, and Ethernet.",
+          photo: "images/Gemini_Generated_Image_v882czv882czv882.jpeg"
+        },
+        {
+          sku: "PB-01",
+          category: "power-banks",
+          name: "Digital Display Power Bank",
+          price: "Retail & Wholesale Available",
+          desc: "Portable power bank with digital percentage display and dual outputs.",
+          photo: "images/Gemini_Generated_Image_c2c1g7c2c1g7c2c1_2.jpeg"
+        },
+        {
+          sku: "CH-01",
+          category: "chargers",
+          name: "Multi-Port Charger",
+          price: "Retail & Wholesale Available",
+          desc: "Compact charger with multiple ports for daily charging.",
+          photo: "images/Gemini_Generated_Image_yn7c7yyn7c7yyn7c.jpeg"
+        },
+        {
+          sku: "CB-01",
+          category: "cables",
+          name: "Braided Charging & Data Cable",
+          price: "Retail & Wholesale Available",
+          desc: "Durable braided cable for everyday charging and data sync.",
+          photo: "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
+        },
+        {
+          sku: "PC-01",
+          category: "phone-cases",
+          name: "Protective Phone Case",
+          price: "Retail & Wholesale Available",
+          desc: "Everyday phone case with soft lining and raised edges.",
+          photo: "images/Gemini_Generated_Image_4p8yyb4p8yyb4p8y.jpeg"
+        },
+        {
+          sku: "PS-01",
+          category: "phone-stands",
+          name: "Adjustable Desktop Phone Stand",
+          price: "Retail & Wholesale Available",
+          desc: "Weighted desktop stand with adjustable viewing angle.",
+          photo: "images/Gemini_Generated_Image_w1mjtw1mjtw1mjtw.jpeg"
+        },
+        {
+          sku: "LL-01",
+          category: "led-light",
+          name: "LED Light",
+          price: "Retail & Wholesale Available",
+          desc: "Compact LED light for practical everyday lighting.",
+          photo: "images/Gemini_Generated_Image_mvrkeimvrkeimvrk.jpeg"
+        }
+      ]
+    };
+
     let catalogData = { categories: [], products: [] };
     let selectedCategorySlug = null;
 
@@ -449,56 +610,4 @@
               }).join("")}
             </div>`
           : `<div class="empty-catalog">
-              <h3>No items listed in ${escapeHtml(catName)} yet</h3>
-              <p>Please contact us for current availability and product options in this category.</p>
-            </div>`;
-
-        catalogContainer.innerHTML = `
-          <div class="detail-bar">
-            <div class="detail-title-wrap">
-              <h3>${escapeHtml(catName)} (${items.length})</h3>
-              ${catDesc ? `<p>${escapeHtml(catDesc)}</p>` : ""}
-            </div>
-            <button type="button" class="back-btn" id="backToCatsBtn">← Back to All Categories</button>
-          </div>
-          ${itemsHtml}
-        `;
-
-        document.getElementById("backToCatsBtn").addEventListener("click", () => closeCategory(true));
-        bindInquiryLinks();
-        return;
-      }
-
-      // 视图 1：默认展示所有大分类卡片
-      if (!categories.length) {
-        catalogContainer.innerHTML = `
-          <div class="empty-catalog">
-            <h3>Catalog is being updated</h3>
-            <p>Please contact us directly for product availability and wholesale details.</p>
-          </div>
-        `;
-        return;
-      }
-
-      catalogContainer.innerHTML = `
-        <div class="category-grid">
-          ${categories.map(cat => {
-            const count = products.filter(p => p.category === cat.slug).length;
-            const firstWithPhoto = products.find(p => p.category === cat.slug && p.photo);
-            const coverSrc = cat.cover || (firstWithPhoto ? firstWithPhoto.photo : "");
-            const thumbHtml = coverSrc
-              ? `<img src="${escapeHtml(coverSrc)}" alt="${escapeHtml(cat.name)}" loading="lazy">`
-              : `<span class="no-photo">${escapeHtml(cat.name)}</span>`;
-
-            return `
-              <button type="button" class="category-card" data-cat-slug="${escapeHtml(cat.slug)}">
-                <div class="cat-thumb">${thumbHtml}</div>
-                <div class="cat-body">
-                  <div>
-                    <div class="cat-meta">
-                      <span class="cat-count">${count}${count === 1 ? "item" : "items"}</span>
-                    </div>
-                    <h3>${escapeHtml(cat.name)}</h3>
-                    <p>${escapeHtml(cat.desc || "")}</p>
-                  </div>
-                  <span class="cat-cta">View All ${escapeHtml(cat.name)}
+              <h3>No items listed in ${escapeHtml(cat
