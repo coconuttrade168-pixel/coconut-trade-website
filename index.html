@@ -196,19 +196,62 @@
     .wholesale-panel ul { padding-left: 19px; margin: 14px 0 0; color: #4a574f; font-size: 14.5px; }
     .wholesale-panel li { padding: 5px 0; }
 
-    /* Contact */
+    /* Contact（支持双栏与居中单栏切换） */
     .contact { background: #fafbf9; }
-    .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 60px; }
-    .contact-card { background: white; border: 1px solid var(--line); border-radius: 7px; padding: 28px; }
-    .contact-card label { display: block; font-size: 13px; font-weight: 650; margin: 13px 0 6px; }
-    .contact-card input, .contact-card textarea {
-      width: 100%; border: 1px solid #dfe5df; border-radius: 4px; padding: 12px;
-      font: inherit; font-size: 14.5px; background: white; color: var(--ink);
+    .contact-top {
+      display: flex; align-items: flex-end; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px; margin-bottom: 28px;
     }
-    .contact-card textarea { min-height: 112px; resize: vertical; }
+    .layout-switch {
+      display: inline-flex; background: white; border: 1px solid #dce3dd;
+      border-radius: 6px; padding: 3px; gap: 2px;
+    }
+    .layout-switch button {
+      border: 0; background: transparent; color: var(--muted);
+      font-size: 12.5px; font-weight: 600; padding: 6px 12px;
+      border-radius: 4px; cursor: pointer;
+    }
+    .layout-switch button.active {
+      background: var(--green); color: white;
+    }
+    .contact-grid {
+      display: grid; grid-template-columns: .9fr 1.1fr;
+      gap: 48px; align-items: start;
+    }
+    .contact-info-box {
+      margin-top: 22px; padding: 18px 20px; background: white;
+      border: 1px solid #dce3dd; border-radius: 7px;
+    }
+    .contact-info-box p {
+      margin: 0 0 7px; font-size: 13.5px; color: var(--muted); line-height: 1.6;
+    }
+    .contact-info-box p:last-child { margin-bottom: 0; }
+    .contact-info-box a { color: var(--green-dark); font-weight: 500; }
+    .contact-card {
+      background: white; border: 1px solid #dce3dd; border-radius: 7px; padding: 24px 26px;
+    }
+    .contact-card label { display: block; font-size: 13px; font-weight: 650; margin: 11px 0 5px; }
+    .contact-card label:first-of-type { margin-top: 0; }
+    .contact-card input, .contact-card textarea {
+      width: 100%; border: 1px solid #d8e0d9; border-radius: 5px; padding: 10px 12px;
+      font: inherit; font-size: 14px; background: white; color: var(--ink);
+    }
+    .contact-card textarea { min-height: 98px; resize: vertical; }
     .contact-card input:focus, .contact-card textarea:focus { outline: 2px solid #b8cdbd; border-color: var(--green); }
-    .contact-card button { margin-top: 18px; }
-    .form-note { color: var(--muted); font-size: 12px; margin: 12px 0 0; }
+    .contact-card button { margin-top: 15px; }
+    .form-note { color: var(--muted); font-size: 12px; margin: 10px 0 0; }
+
+    /* 居中单栏模式 */
+    .contact.centered-mode .contact-top {
+      max-width: 660px; margin-left: auto; margin-right: auto;
+    }
+    .contact.centered-mode .contact-grid {
+      max-width: 660px; margin: 0 auto;
+      grid-template-columns: 1fr; gap: 24px;
+    }
+    .contact.centered-mode .contact-info-box {
+      margin-top: 16px;
+    }
 
     /* Footer */
     footer { padding: 32px 0; border-top: 1px solid var(--line); }
@@ -329,30 +372,48 @@
     </section>
 
     <section class="contact" id="contact">
-      <div class="wrap contact-grid">
-        <div>
-          <div class="eyebrow">Contact</div>
-          <h2>Let's talk about what you need.</h2>
-          <p class="section-copy">Have a product question or wholesale inquiry? Send us a message and include a few details so we can better understand your request.</p>
-          <p class="section-copy" style="margin-top:18px;font-size:14px">Coconut Trade Inc.<br>United States</p>
+      <div class="wrap">
+        <div class="contact-top">
+          <div>
+            <div class="eyebrow">Contact</div>
+            <h2 style="margin-bottom:0">Let's talk about what you need.</h2>
+          </div>
+          <div class="layout-switch" role="group" aria-label="Contact layout">
+            <button type="button" id="layoutSplitBtn" class="active">Two-Column</button>
+            <button type="button" id="layoutCenterBtn">Centered</button>
+          </div>
         </div>
-        <form class="contact-card" id="contactForm">
-          <input type="hidden" name="access_key" value="b6d4cc7a-233e-403a-a5ac-8ecb96ac381d">
-          <input type="hidden" name="subject" value="New Website Inquiry - Coconut Trade Inc.">
-          <input type="hidden" name="from_name" value="Coconut Trade Inc. Website">
-          <input type="checkbox" name="botcheck" style="display:none;">
 
-          <label for="name">Name</label>
-          <input id="name" name="name" autocomplete="name" required>
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email" required>
-          <label for="company">Company / Store (Optional)</label>
-          <input id="company" name="company" autocomplete="organization">
-          <label for="message">How can we help?</label>
-          <textarea id="message" name="message" required placeholder="Tell us what products or information you are looking for."></textarea>
-          <button class="btn primary" id="submitBtn" type="submit">Send Inquiry</button>
-          <p class="form-note" id="formStatus">Send us a message directly here and we will reply to your email.</p>
-        </form>
+        <div class="contact-grid">
+          <div>
+            <p class="section-copy">Have a product question or wholesale inquiry? Send us a message and include a few details so we can better understand your request.</p>
+            <div class="contact-info-box">
+              <p><strong>Coconut Trade Inc.</strong></p>
+              <p>1073 East 15th Street, Brooklyn, NY 11230</p>
+              <p>Phone: <a href="tel:646-879-0150">646-879-0150</a></p>
+              <p>Email: <a href="mailto:coconuttrade168@gmail.com">coconuttrade168@gmail.com</a></p>
+              <p>Typical response within 1 business day.</p>
+            </div>
+          </div>
+
+          <form class="contact-card" id="contactForm">
+            <input type="hidden" name="access_key" value="b6d4cc7a-233e-403a-a5ac-8ecb96ac381d">
+            <input type="hidden" name="subject" value="New Website Inquiry - Coconut Trade Inc.">
+            <input type="hidden" name="from_name" value="Coconut Trade Inc. Website">
+            <input type="checkbox" name="botcheck" style="display:none;">
+
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" required>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <label for="company">Company / Store (Optional)</label>
+            <input id="company" name="company" autocomplete="organization">
+            <label for="message">How can we help?</label>
+            <textarea id="message" name="message" required placeholder="Tell us what products or information you are looking for."></textarea>
+            <button class="btn primary" id="submitBtn" type="submit">Send Inquiry</button>
+            <p class="form-note" id="formStatus">Send us a message directly here and we will reply to your email.</p>
+          </form>
+        </div>
       </div>
     </section>
   </main>
@@ -377,6 +438,21 @@
     const messageField = document.getElementById("message");
     const catalogContainer = document.getElementById("catalogContainer");
     const productsSection = document.getElementById("products");
+    const contactSection = document.getElementById("contact");
+    const layoutSplitBtn = document.getElementById("layoutSplitBtn");
+    const layoutCenterBtn = document.getElementById("layoutCenterBtn");
+
+    layoutSplitBtn.addEventListener("click", () => {
+      contactSection.classList.remove("centered-mode");
+      layoutSplitBtn.classList.add("active");
+      layoutCenterBtn.classList.remove("active");
+    });
+
+    layoutCenterBtn.addEventListener("click", () => {
+      contactSection.classList.add("centered-mode");
+      layoutCenterBtn.classList.add("active");
+      layoutSplitBtn.classList.remove("active");
+    });
 
     const FALLBACK_CATALOG = {
       categories: [
