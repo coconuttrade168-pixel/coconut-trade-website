@@ -79,10 +79,18 @@
     {
       "sku": "WE-01",
       "category": "wireless-earphones",
-      "name": "Wireless Bluetooth Earphones",
-      "price": "Retail & Wholesale Available",
-      "desc": "Compact wireless Bluetooth earphones for everyday listening and calls.",
-      "photo": ""
+      "name": "Compact True Wireless Earbuds with LED Indicators",
+      "price": "In Stock · Retail & Wholesale",
+      "desc": "Black in-ear wireless Bluetooth earbuds with a compact charging case and indicator lights for daily calls and listening.",
+      "photo": "images/we1.png"
+    },
+    {
+      "sku": "WE-02",
+      "category": "wireless-earphones",
+      "name": "Digital Display True Wireless Earbuds",
+      "price": "In Stock · Retail & Wholesale",
+      "desc": "Black in-ear wireless Bluetooth earbuds with a charging case featuring a digital battery percentage display.",
+      "photo": "images/we2.png"
     },
     {
       "sku": "OE-01",
