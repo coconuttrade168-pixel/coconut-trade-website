@@ -239,10 +239,16 @@
 
     .product-foot {
       margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line);
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
     }
-    .card-link { font-size: 14.5px; font-weight: 650; color: var(--green); }
+    .card-link { font-size: 14px; font-weight: 650; color: var(--green); }
     .card-link:hover { color: var(--green-dark); }
+    .buy-now-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 7px 13px; border-radius: 5px; background: var(--green); color: white;
+      font-size: 13.5px; font-weight: 650;
+    }
+    .buy-now-btn:hover { background: var(--green-dark); }
     .empty-catalog {
       border: 1px dashed #cbd5cb; border-radius: 8px; padding: 48px 24px;
       text-align: center; background: white;
@@ -596,7 +602,9 @@
           sku: "HB-01",
           category: "usb-hubs",
           name: "7-Port USB 3.0 Hub with Individual Switches",
+          retail_price: "$7.35",
           price: "In Stock · Retail & Wholesale",
+          buy_url: "https://coconuttradeinc.square.site/product/7-port-usb-3-0-hub-r-/TNZQL2IDI7PRQDEFMNAWDBTT?cs=true&cst=custom",
           desc: "Black 7-port USB 3.0 hub featuring individual power switches and LED status indicators for desktop and accessory control.",
           photo: "images/7ports.png"
         },
@@ -604,6 +612,7 @@
           sku: "HB-02",
           category: "usb-hubs",
           name: "Aluminum Multi-Port Hub & Card Reader",
+          retail_price: "$8.25",
           price: "In Stock · Retail & Wholesale",
           desc: "Silver aluminum hub with USB ports, card slots, and a dual USB-C / USB-A connector cable for everyday expansion.",
           photo: "images/8portsss.png"
@@ -612,6 +621,7 @@
           sku: "HB-03",
           category: "usb-hubs",
           name: "Slim Multi-Port USB Hub",
+          retail_price: "$6.25",
           price: "In Stock · Retail & Wholesale",
           desc: "Slim metallic multi-port USB hub with an integrated dual USB-C / USB-A cable for laptops and workspaces.",
           photo: "images/7portss.png"
@@ -726,6 +736,13 @@
         .replace(/"/g, "&quot;");
     }
 
+    function sanitizeUrl(url) {
+      const raw = String(url || "").trim();
+      if (!raw) return "";
+      if (/^https?:\/\//i.test(raw)) return raw;
+      return "";
+    }
+
     function formatRetailPrice(val) {
       if (val === undefined || val === null) return "";
       const str = String(val).trim();
@@ -811,6 +828,10 @@
                 const priceHtml = item.price
                   ? `<div class="status-wrap"><span class="status-badge ${statusInfo.badgeClass}">${escapeHtml(item.price)}</span></div>`
                   : "";
+                const safeBuyUrl = sanitizeUrl(item.buy_url);
+                const buyBtnHtml = safeBuyUrl
+                  ? `<a class="buy-now-btn" href="${escapeHtml(safeBuyUrl)}" target="_blank" rel="noopener noreferrer">Buy Now →</a>`
+                  : "";
 
                 return `
                   <article class="product-card">
@@ -823,6 +844,7 @@
                       ${priceHtml}
                       <div class="product-foot">
                         <a class="card-link" href="#contact" data-inquiry="${escapeHtml(item.name)}">${statusInfo.ctaLabel}</a>
+                        ${buyBtnHtml}
                       </div>
                     </div>
                   </article>
