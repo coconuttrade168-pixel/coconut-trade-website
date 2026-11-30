@@ -194,12 +194,19 @@
     .product-title { margin: 0 0 8px; font-size: 17.5px; line-height: 1.35; }
     .product-desc { margin: 0 0 14px; color: var(--muted); font-size: 14.5px; line-height: 1.6; }
 
-    /* Retail Price 展示 + 库存与报价状态颜色区分 */
+    /* Retail Price + 右侧 Buy Now 布局 */
     .retail-price-box {
       margin-bottom: 12px;
       font-size: 14px;
       line-height: 1.45;
       color: var(--ink);
+    }
+    .retail-price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
     }
     .retail-price-value {
       font-size: 16px;
@@ -208,10 +215,18 @@
     }
     .retail-price-note {
       display: block;
-      margin-top: 2px;
+      margin-top: 3px;
       font-size: 12px;
       color: var(--muted);
     }
+    .buy-now-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 6px 12px; border-radius: 5px; background: var(--green); color: white;
+      font-size: 13px; font-weight: 650; white-space: nowrap;
+    }
+    .buy-now-btn:hover { background: var(--green-dark); }
+
+    /* 库存与报价状态颜色区分 */
     .status-wrap { margin-bottom: 16px; }
     .status-badge {
       display: inline-block;
@@ -243,12 +258,6 @@
     }
     .card-link { font-size: 14px; font-weight: 650; color: var(--green); }
     .card-link:hover { color: var(--green-dark); }
-    .buy-now-btn {
-      display: inline-flex; align-items: center; justify-content: center;
-      padding: 7px 13px; border-radius: 5px; background: var(--green); color: white;
-      font-size: 13.5px; font-weight: 650;
-    }
-    .buy-now-btn:hover { background: var(--green-dark); }
     .empty-catalog {
       border: 1px dashed #cbd5cb; border-radius: 8px; padding: 48px 24px;
       text-align: center; background: white;
@@ -822,15 +831,21 @@
                 const skuHtml = item.sku ? `<div class="product-sku">Model / SKU: ${escapeHtml(item.sku)}</div>` : "";
                 const statusInfo = getStatusStyle(item.price);
                 const formattedRetail = formatRetailPrice(item.retail_price);
-                const retailHtml = formattedRetail
-                  ? `<div class="retail-price-box">Retail Price: <span class="retail-price-value">${escapeHtml(formattedRetail)}</span><span class="retail-price-note">Item price only; excludes shipping (if applicable) &amp; tax.</span></div>`
-                  : "";
-                const priceHtml = item.price
-                  ? `<div class="status-wrap"><span class="status-badge ${statusInfo.badgeClass}">${escapeHtml(item.price)}</span></div>`
-                  : "";
                 const safeBuyUrl = sanitizeUrl(item.buy_url);
                 const buyBtnHtml = safeBuyUrl
                   ? `<a class="buy-now-btn" href="${escapeHtml(safeBuyUrl)}" target="_blank" rel="noopener noreferrer">Buy Now →</a>`
+                  : "";
+                const retailHtml = (formattedRetail || buyBtnHtml)
+                  ? `<div class="retail-price-box">
+                      <div class="retail-price-row">
+                        ${formattedRetail ? `<div>Retail Price: <span class="retail-price-value">${escapeHtml(formattedRetail)}</span></div>` : `<div></div>`}
+                        ${buyBtnHtml}
+                      </div>
+                      ${formattedRetail ? `<span class="retail-price-note">Item price only; excludes shipping (if applicable) &amp; tax.</span>` : ""}
+                    </div>`
+                  : "";
+                const priceHtml = item.price
+                  ? `<div class="status-wrap"><span class="status-badge ${statusInfo.badgeClass}">${escapeHtml(item.price)}</span></div>`
                   : "";
 
                 return `
@@ -844,7 +859,6 @@
                       ${priceHtml}
                       <div class="product-foot">
                         <a class="card-link" href="#contact" data-inquiry="${escapeHtml(item.name)}">${statusInfo.ctaLabel}</a>
-                        ${buyBtnHtml}
                       </div>
                     </div>
                   </article>
