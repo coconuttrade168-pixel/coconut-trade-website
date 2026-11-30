@@ -165,24 +165,30 @@
     {
       "sku": "PB-01",
       "category": "power-banks",
-      "name": "Magnetic Wireless Battery Pack",
-      "price": "In Stock · Retail & Wholesale",
+      "name": "Magnetic Wireless Battery Pack",      
+      "retail_price": "$7.75",
+      "price": "In Stock · Retail & Wholesale",      
+      "buy_url": "https://coconuttradeinc.square.site/product/magnetic-power-bank-5000mah-r-/MYJHGPJM6WV7SCI5JVD7YHKV?cs=true&cst=custom",
       "desc": "Slim white magnetic battery pack for convenient everyday charging.",
       "photo": "images/pb1.png"
     },
     {
       "sku": "CH-01",
       "category": "chargers",
-      "name": "Compact White Wall Charger Adapter",
-      "price": "In Stock · Retail & Wholesale",
+      "name": "Compact White Wall Charger Adapter",      
+      "retail_price": "$4.75",
+      "price": "In Stock · Retail & Wholesale",      
+      "buy_url": "https://coconuttradeinc.square.site/product/20w-usb-c-fast-charger-r-/EQBDF3U5QQXV755RFVWKODQC?cs=true&cst=custom",
       "desc": "Compact white AC wall charger with two-prong plug for everyday device charging.",
       "photo": "images/pw1.png"
     },
     {
       "sku": "CH-02",
       "category": "chargers",
-      "name": "48W Multi-Port USB & PD Fast Charger",
-      "price": "In Stock · Retail & Wholesale",
+      "name": "48W Multi-Port USB & PD Fast Charger",      
+      "retail_price": "$6.50",
+      "price": "In Stock · Retail & Wholesale",      
+      "buy_url": "https://coconuttradeinc.square.site/product/48w-5-port-fast-charger-r-/FSQQOIV3LYGCVR66NSBM77ZC?cs=true&cst=custom",
       "desc": "White multi-port wall charger featuring Quick Charge 48W styling, a PD18W port, and multiple USB ports for daily charging.",
       "photo": "images/pw2.png"
     },
@@ -221,16 +227,20 @@
     {
       "sku": "PS-01",
       "category": "phone-stands",
-      "name": "Foldable Dual-Hinge Aluminum Phone Stand",
-      "price": "In Stock · Retail & Wholesale",
+      "name": "Foldable Dual-Hinge Aluminum Phone Stand",      
+      "retail_price": "$6.50",
+      "price": "In Stock · Retail & Wholesale",      
+      "buy_url": "https://coconuttradeinc.square.site/product/foldable-aluminum-stand-r-/J5ED6EOMSVKX2KNZUJMG7QYB?cs=true&cst=custom",
       "desc": "Matte black foldable desktop phone stand with dual-hinge angle adjustment and anti-slip pads.",
       "photo": "images/ps2.png"
     },
     {
       "sku": "PS-02",
       "category": "phone-stands",
-      "name": "Adjustable Height Desktop Phone Stand",
-      "price": "In Stock · Retail & Wholesale",
+      "name": "Adjustable Height Desktop Phone Stand",      
+      "retail_price": "$3.90",
+      "price": "In Stock · Retail & Wholesale", 
+      "buy_url": "https://coconuttradeinc.square.site/product/foldable-desktop-stand-r-/OYKFGBLHSGQHK75OCGERKPMB?cs=true&cst=custom",
       "desc": "White desktop phone stand with a textured non-slip back pad and adjustable telescopic support arm.",
       "photo": "images/ps1.png"
     },
