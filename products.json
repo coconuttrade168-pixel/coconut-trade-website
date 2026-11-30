@@ -37,9 +37,9 @@
       "cover": "images/usbhub.jpeg"
     },
     {
-      "slug": "memory-cards-micro-sd",
-      "name": "Memory Cards & Micro SD",
-      "desc": "Memory cards and microSD storage options for cameras, phones, and everyday data.",
+      "slug": "memory-cards",
+      "name": "Memory Cards",
+      "desc": "Memory cards and microSD cards for cameras, phones, and everyday storage.",
       "cover": "images/sdcard.jpeg"
     },
     {
@@ -149,7 +149,7 @@
       "category": "bluetooth-speakers",
       "name": "Portable Wireless Bluetooth Speaker",
       "price": "Quote Only · Bulk & Sourcing",
-      "desc": "Compact wireless Bluetooth speaker designed for everyday desktop, room, or portable audio.",
+      "desc": "Compact wireless Bluetooth speaker for everyday music at home, on your desk, or on the go.",
       "photo": ""
     },
     {
@@ -184,10 +184,10 @@
     },
     {
       "sku": "SD-01",
-      "category": "memory-cards-micro-sd",
-      "name": "MicroSD & Memory Card Options",
+      "category": "memory-cards",
+      "name": "SD & MicroSD Memory Cards",
       "price": "Quote Only · Bulk & Sourcing",
-      "desc": "Storage memory cards and microSD options available by inquiry for capacity, speed class, and volume.",
+      "desc": "SD and microSD cards for cameras, phones, and everyday storage—contact us for available sizes and bulk pricing.",
       "photo": ""
     },
     {
