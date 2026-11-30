@@ -106,7 +106,29 @@
       gap: 24px;
       flex-wrap: wrap;
     }
+    .catalog-intro-left {
+      flex: 1 1 540px;
+      max-width: 740px;
+    }
     .section-copy { color: var(--muted); font-size: 15.5px; margin: 12px 0 0; line-height: 1.7; max-width: 680px; }
+    .catalog-quick-tips {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 13.5px;
+      color: #4a574f;
+    }
+    .catalog-quick-tips span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .catalog-quick-tips span::before {
+      content: "•";
+      color: var(--green);
+      font-weight: 700;
+    }
 
     /* Browse by Category 右侧正方形 Square 块 */
     .square-store-badge {
@@ -452,7 +474,15 @@
         <div class="section-head">
           <div class="eyebrow">Product Catalog</div>
           <div class="catalog-top-row">
-            <h2>Browse by Category</h2>
+            <div class="catalog-intro-left">
+              <h2>Browse by Category</h2>
+              <p class="section-copy">Select a product category below to view available models, photos, and inquiry details, or visit our Square store for direct retail checkout.</p>
+              <div class="catalog-quick-tips">
+                <span>11 categories &amp; 20 listed models</span>
+                <span>Direct retail checkout on Square</span>
+                <span>Bulk &amp; wholesale inquiries welcome</span>
+              </div>
+            </div>
             <a class="square-store-badge" href="https://coconuttradeinc.square.site" target="_blank" rel="noopener noreferrer" aria-label="Visit Coconut Trade Inc. Square Online Store">
               <span class="square-mark" aria-hidden="true"><span class="square-mark-inner"></span></span>
               <span class="square-badge-text">
@@ -461,7 +491,6 @@
               </span>
             </a>
           </div>
-          <p class="section-copy">Select a product category below to view available models, photos, and inquiry details, or visit our Square store for direct retail checkout.</p>
           <div class="availability-note">
             <div><strong>In Stock:</strong> Ready for prompt order inquiry and fulfillment.</div>
             <div><strong>Quote Only:</strong> Pricing and lead times depend on order quantity, specs, and sourcing availability—please inquire.</div>
