@@ -71,16 +71,20 @@
     {
       "sku": "BC-01",
       "category": "bone-conduction-earphones",
-      "name": "Ear-Hook Wireless Earphones with Charging Case",
-      "price": "In Stock · Retail & Wholesale",
+      "name": "Ear-Hook Wireless Earphones with Charging Case",      
+      "retail_price": "$10.00",
+      "price": "In Stock · Retail & Wholesale",      
+      "buy_url": "https://coconuttradeinc.square.site/product/open-ear-wireless-earbuds-r-/2BOQCUIHQ6BCJ4TQQNJKEGVW?cs=true&cst=custom",
       "desc": "Black ear-hook open-ear wireless earphones with a matching oval charging case for everyday wear and workouts.",
       "photo": "images/wb2.png"
     },
     {
       "sku": "BC-02",
       "category": "bone-conduction-earphones",
-      "name": "Black & Gold Ear-Hook Open-Ear Headphones",
-      "price": "In Stock · Retail & Wholesale",
+      "name": "Black & Gold Ear-Hook Open-Ear Headphones",      
+      "retail_price": "$9.25",
+      "price": "In Stock · Retail & Wholesale",      
+      "buy_url": "https://coconuttradeinc.square.site/product/g15-ai-open-ear-earbuds-r-/E3RAYBPNAPCTJS7SLGMM3RP3?cs=true&cst=custom",
       "desc": "Black ear-hook open-ear headphones with gold circular accent buttons for comfortable daily listening.",
       "photo": "images/wb1.png"
     },
