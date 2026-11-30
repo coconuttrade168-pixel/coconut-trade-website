@@ -175,10 +175,26 @@
     {
       "sku": "CB-01",
       "category": "cables",
-      "name": "Braided Charging & Data Cable",
-      "price": "Retail & Wholesale Available",
-      "desc": "Durable braided cable for everyday charging and data sync.",
-      "photo": "images/Gemini_Generated_Image_cse7l7cse7l7cse7.jpeg"
+      "name": "USB-C to Lightning Charging & Data Cable",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "White USB-C to Lightning cable for everyday charging and data sync.",
+      "photo": "images/cable3.png"
+    },
+    {
+      "sku": "CB-02",
+      "category": "cables",
+      "name": "USB-C to USB-C Charging & Data Cable",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "White dual USB-C cable for everyday fast charging and data connection.",
+      "photo": "images/cable2.png"
+    },
+    {
+      "sku": "CB-03",
+      "category": "cables",
+      "name": "USB-A to USB-C Charging & Data Cable",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "White USB-A to USB-C cable for standard wall adapters and everyday device charging.",
+      "photo": "images/cable1.png"
     },
     {
       "sku": "PC-01",
