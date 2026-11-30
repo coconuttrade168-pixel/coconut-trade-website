@@ -833,7 +833,7 @@
                 const formattedRetail = formatRetailPrice(item.retail_price);
                 const safeBuyUrl = sanitizeUrl(item.buy_url);
                 const buyBtnHtml = safeBuyUrl
-                  ? `<a class="buy-now-btn" href="${escapeHtml(safeBuyUrl)}" target="_blank" rel="noopener noreferrer">Buy Now →</a>`
+                  ? `<a class="buy-now-btn" href="${escapeHtml(safeBuyUrl)}" target="_blank" rel="noopener noreferrer">Buy Now</a>`
                   : "";
                 const retailHtml = (formattedRetail || buyBtnHtml)
                   ? `<div class="retail-price-box">
