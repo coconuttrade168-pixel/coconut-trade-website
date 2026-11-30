@@ -194,8 +194,25 @@
     .product-title { margin: 0 0 8px; font-size: 17.5px; line-height: 1.35; }
     .product-desc { margin: 0 0 14px; color: var(--muted); font-size: 14.5px; line-height: 1.6; }
 
-    /* 库存与报价状态颜色区分 + Retail Price 展示 */
-    .status-wrap { margin-bottom: 12px; }
+    /* Retail Price 展示 + 库存与报价状态颜色区分 */
+    .retail-price-box {
+      margin-bottom: 12px;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+    .retail-price-value {
+      font-size: 16px;
+      font-weight: 750;
+      color: var(--ink);
+    }
+    .retail-price-note {
+      display: block;
+      margin-top: 2px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .status-wrap { margin-bottom: 16px; }
     .status-badge {
       display: inline-block;
       font-size: 13px;
@@ -218,23 +235,6 @@
       background: var(--pale);
       color: var(--ink);
       border: 1px solid var(--line);
-    }
-    .retail-price-box {
-      margin-bottom: 16px;
-      font-size: 14px;
-      line-height: 1.45;
-      color: var(--ink);
-    }
-    .retail-price-value {
-      font-size: 16px;
-      font-weight: 750;
-      color: var(--ink);
-    }
-    .retail-price-note {
-      display: block;
-      margin-top: 2px;
-      font-size: 12px;
-      color: var(--muted);
     }
 
     .product-foot {
@@ -804,12 +804,12 @@
                   : `<span class="no-photo">Photo Coming Soon</span>`;
                 const skuHtml = item.sku ? `<div class="product-sku">Model / SKU: ${escapeHtml(item.sku)}</div>` : "";
                 const statusInfo = getStatusStyle(item.price);
-                const priceHtml = item.price
-                  ? `<div class="status-wrap"><span class="status-badge ${statusInfo.badgeClass}">${escapeHtml(item.price)}</span></div>`
-                  : "";
                 const formattedRetail = formatRetailPrice(item.retail_price);
                 const retailHtml = formattedRetail
                   ? `<div class="retail-price-box">Retail Price: <span class="retail-price-value">${escapeHtml(formattedRetail)}</span><span class="retail-price-note">Item price only; excludes shipping (if applicable) &amp; tax.</span></div>`
+                  : "";
+                const priceHtml = item.price
+                  ? `<div class="status-wrap"><span class="status-badge ${statusInfo.badgeClass}">${escapeHtml(item.price)}</span></div>`
                   : "";
 
                 return `
@@ -819,8 +819,8 @@
                       ${skuHtml}
                       <h3 class="product-title">${escapeHtml(item.name)}</h3>
                       <p class="product-desc">${escapeHtml(item.desc || "")}</p>
-                      ${priceHtml}
                       ${retailHtml}
+                      ${priceHtml}
                       <div class="product-foot">
                         <a class="card-link" href="#contact" data-inquiry="${escapeHtml(item.name)}">${statusInfo.ctaLabel}</a>
                       </div>
