@@ -247,8 +247,10 @@
     {
       "sku": "LL-01",
       "category": "led-light",
-      "name": "Slim Under-Cabinet Wireless LED Light Bar",
-      "price": "In Stock · Retail & Wholesale",
+      "name": "Slim Under-Cabinet Wireless LED Light Bar",      
+      "retail_price": "$4.00",
+      "price": "In Stock · Retail & Wholesale",      
+      "buy_url": "https://coconuttradeinc.square.site/product/motion-sensor-light-r-/ZACZDNYIPOS7WCRE6XB5CDFZ?cs=true&cst=custom",
       "desc": "Slim wireless LED light bar with sensor control and magnetic mounting for shelves, cabinets, and indoor spaces.",
       "photo": "images/led1.png"
     }
