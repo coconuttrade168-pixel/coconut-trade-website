@@ -98,8 +98,23 @@
 
     /* 通用区块 */
     section { padding: 78px 0; }
-    .section-head { max-width: 650px; margin-bottom: 32px; }
+    .section-head { max-width: 680px; margin-bottom: 32px; }
     .section-copy { color: var(--muted); font-size: 15.5px; margin: 0; line-height: 1.7; }
+
+    /* 目录顶部供货与报价简洁说明 */
+    .availability-note {
+      margin-top: 16px;
+      padding: 12px 16px;
+      background: var(--pale);
+      border-left: 3px solid var(--green);
+      border-radius: 5px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+    .availability-note strong {
+      color: var(--ink);
+    }
 
     /* About Us */
     .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: start; }
@@ -338,6 +353,9 @@
           <div class="eyebrow">Product Catalog</div>
           <h2>Browse by Category</h2>
           <p class="section-copy">Select a product category below to view available models, photos, and inquiry details.</p>
+          <div class="availability-note">
+            <strong>Availability Guide:</strong> <strong>In Stock</strong> items are available for prompt order inquiry and fulfillment. <strong>Quote Only</strong> items require an inquiry—pricing and lead times depend on order quantity, specs, and sourcing availability.
+          </div>
         </div>
 
         <div id="catalogContainer">
