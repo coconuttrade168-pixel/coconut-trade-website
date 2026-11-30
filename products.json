@@ -207,10 +207,18 @@
     {
       "sku": "PS-01",
       "category": "phone-stands",
-      "name": "Adjustable Desktop Phone Stand",
-      "price": "Retail & Wholesale Available",
-      "desc": "Weighted desktop stand with adjustable viewing angle.",
-      "photo": "images/Gemini_Generated_Image_w1mjtw1mjtw1mjtw.jpeg"
+      "name": "Foldable Dual-Hinge Aluminum Phone Stand",
+      "price": "In Stock · Retail & Wholesale",
+      "desc": "Matte black foldable desktop phone stand with dual-hinge angle adjustment and anti-slip pads.",
+      "photo": "images/ps2.png"
+    },
+    {
+      "sku": "PS-02",
+      "category": "phone-stands",
+      "name": "Adjustable Height Desktop Phone Stand",
+      "price": "In Stock · Retail & Wholesale",
+      "desc": "White desktop phone stand with a textured non-slip back pad and adjustable telescopic support arm.",
+      "photo": "images/ps1.png"
     },
     {
       "sku": "LL-01",
