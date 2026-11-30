@@ -101,22 +101,29 @@
     .section-head { max-width: 100%; margin-bottom: 32px; }
     .catalog-top-row {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 24px;
       flex-wrap: wrap;
     }
     .section-copy { color: var(--muted); font-size: 15.5px; margin: 12px 0 0; line-height: 1.7; max-width: 680px; }
 
-    /* Browse by Category 右侧放大版正方形 Square 入口 */
+    /* Browse by Category 右侧正方形 Square 块 */
     .square-store-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 14px;
-      padding: 12px 18px;
+      width: 116px;
+      height: 116px;
+      margin-top: 10px;
+      padding: 12px 10px;
       background: var(--white);
       border: 1px solid #d5ded7;
-      border-radius: 8px;
+      border-radius: 10px;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 8px;
+      flex-shrink: 0;
       transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
     }
     .square-store-badge:hover {
@@ -125,9 +132,9 @@
       box-shadow: 0 8px 20px rgba(32,41,35,.07);
     }
     .square-mark {
-      width: 44px;
-      height: 44px;
-      border-radius: 6px;
+      width: 42px;
+      height: 42px;
+      border-radius: 7px;
       background: #111827;
       display: inline-flex;
       align-items: center;
@@ -135,8 +142,8 @@
       flex-shrink: 0;
     }
     .square-mark-inner {
-      width: 18px;
-      height: 18px;
+      width: 17px;
+      height: 17px;
       border: 3px solid #ffffff;
       border-radius: 3px;
       display: block;
@@ -144,15 +151,16 @@
     .square-badge-text {
       display: flex;
       flex-direction: column;
-      line-height: 1.3;
+      line-height: 1.25;
+      gap: 2px;
     }
     .square-badge-sub {
-      font-size: 12px;
+      font-size: 10.5px;
       color: var(--muted);
       font-weight: 500;
     }
     .square-badge-title {
-      font-size: 15.5px;
+      font-size: 12.5px;
       color: var(--ink);
       font-weight: 750;
     }
@@ -449,7 +457,7 @@
               <span class="square-mark" aria-hidden="true"><span class="square-mark-inner"></span></span>
               <span class="square-badge-text">
                 <span class="square-badge-sub">Powered by Square</span>
-                <span class="square-badge-title">Visit Square Store</span>
+                <span class="square-badge-title">Square Store</span>
               </span>
             </a>
           </div>
