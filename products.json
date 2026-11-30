@@ -124,14 +124,15 @@
       "desc": "White wired earphones with inline volume controls and a USB-C connector in a compact square case.",
       "photo": "images/w1.png"
     },
-    {
-      "sku": "HB-01",
-      "category": "usb-hubs",
-      "name": "7-Port USB 3.0 Hub with Individual Switches",
-      "price": "In Stock · Retail & Wholesale",
-      "desc": "Black 7-port USB 3.0 hub featuring individual power switches and LED status indicators for desktop and accessory control.",
-      "photo": "images/7ports.png"
-    },
+{
+  "sku": "HB-01",
+  "category": "usb-hubs",
+  "name": "7-Port USB 3.0 Hub with Individual Switches",
+  "retail_price": "$16.99",
+  "price": "In Stock · Retail & Wholesale",
+  "desc": "Black 7-port USB 3.0 hub featuring individual power switches and LED status indicators for desktop and accessory control.",
+  "photo": "images/7ports.png"
+},
     {
       "sku": "HB-02",
       "category": "usb-hubs",
