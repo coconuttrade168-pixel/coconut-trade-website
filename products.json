@@ -25,10 +25,22 @@
       "cover": "images/wired.jpeg"
     },
     {
+      "slug": "bluetooth-speakers",
+      "name": "Bluetooth Speakers",
+      "desc": "Portable Bluetooth speakers for everyday music, desk setups, and on-the-go audio.",
+      "cover": "images/speaker.jpeg"
+    },
+    {
       "slug": "usb-hubs",
       "name": "USB Hubs",
       "desc": "Multi-port USB hubs for expanding ports on laptops and desktops.",
       "cover": "images/usbhub.jpeg"
+    },
+    {
+      "slug": "memory-cards-micro-sd",
+      "name": "Memory Cards & Micro SD",
+      "desc": "Memory cards and microSD storage options for cameras, phones, and everyday data.",
+      "cover": "images/sdcard.jpeg"
     },
     {
       "slug": "power-banks",
@@ -71,9 +83,9 @@
     {
       "sku": "BC-01",
       "category": "bone-conduction-earphones",
-      "name": "Ear-Hook Wireless Earphones with Charging Case",      
+      "name": "Ear-Hook Wireless Earphones with Charging Case",
       "retail_price": "$10.00",
-      "price": "In Stock · Retail & Wholesale",      
+      "price": "In Stock · Retail & Wholesale",
       "buy_url": "https://coconuttradeinc.square.site/product/open-ear-wireless-earbuds-r-/2BOQCUIHQ6BCJ4TQQNJKEGVW?cs=true&cst=custom",
       "desc": "Black ear-hook open-ear wireless earphones with a matching oval charging case for everyday wear and workouts.",
       "photo": "images/wb2.png"
@@ -81,9 +93,9 @@
     {
       "sku": "BC-02",
       "category": "bone-conduction-earphones",
-      "name": "Black & Gold Ear-Hook Open-Ear Headphones",      
+      "name": "Black & Gold Ear-Hook Open-Ear Headphones",
       "retail_price": "$9.25",
-      "price": "In Stock · Retail & Wholesale",      
+      "price": "In Stock · Retail & Wholesale",
       "buy_url": "https://coconuttradeinc.square.site/product/g15-ai-open-ear-earbuds-r-/E3RAYBPNAPCTJS7SLGMM3RP3?cs=true&cst=custom",
       "desc": "Black ear-hook open-ear headphones with gold circular accent buttons for comfortable daily listening.",
       "photo": "images/wb1.png"
@@ -99,9 +111,9 @@
     {
       "sku": "WE-02",
       "category": "wireless-earphones",
-      "name": "Digital Display True Wireless Earbuds",      
+      "name": "Digital Display True Wireless Earbuds",
       "retail_price": "$5.50",
-      "price": "In Stock · Retail & Wholesale",      
+      "price": "In Stock · Retail & Wholesale",
       "buy_url": "https://coconuttradeinc.square.site/product/true-wireless-stereo-earbuds-r-/M2GFDOPLG3BBND7BFWW2FJ3E?cs=true&cst=custom",
       "desc": "Black in-ear wireless Bluetooth earbuds with a charging case featuring a digital battery percentage display.",
       "photo": "images/we2.png"
@@ -109,9 +121,9 @@
     {
       "sku": "WE-03",
       "category": "wireless-earphones",
-      "name": "Transparent Case Digital Display Wireless Earbuds",      
+      "name": "Transparent Case Digital Display Wireless Earbuds",
       "retail_price": "$7.25",
-      "price": "In Stock · Retail & Wholesale",      
+      "price": "In Stock · Retail & Wholesale",
       "buy_url": "https://coconuttradeinc.square.site/product/transparent-wireless-earbuds-r-/W252VJ6HT47BG5B3QMLMEB5P?cs=true&cst=custom",
       "desc": "Black stem-style in-ear wireless Bluetooth earbuds with a clear charging case and digital battery display.",
       "photo": "images/we3.png"
@@ -133,6 +145,14 @@
       "photo": "images/w1.png"
     },
     {
+      "sku": "SP-01",
+      "category": "bluetooth-speakers",
+      "name": "Portable Wireless Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact wireless Bluetooth speaker designed for everyday desktop, room, or portable audio.",
+      "photo": ""
+    },
+    {
       "sku": "HB-01",
       "category": "usb-hubs",
       "name": "7-Port USB 3.0 Hub with Individual Switches",
@@ -147,7 +167,7 @@
       "category": "usb-hubs",
       "name": "Aluminum Multi-Port Hub & Card Reader",
       "retail_price": "$8.25",
-      "price": "In Stock · Retail & Wholesale",    
+      "price": "In Stock · Retail & Wholesale",
       "buy_url": "https://coconuttradeinc.square.site/product/8-in-1-usb-c-hub-r-/HAVYQCYSV5H4J3Z6TU2C5GTT?cs=true&cst=custom",
       "desc": "Silver aluminum hub with USB ports, card slots, and a dual USB-C / USB-A connector cable for everyday expansion.",
       "photo": "images/8portsss.png"
@@ -157,17 +177,25 @@
       "category": "usb-hubs",
       "name": "Slim Multi-Port USB Hub",
       "retail_price": "$6.25",
-      "price": "In Stock · Retail & Wholesale",      
+      "price": "In Stock · Retail & Wholesale",
       "buy_url": "https://coconuttradeinc.square.site/product/7-port-usb-hub-r-/5MA36YL7PEOYCTDHY73P46SE?si=true",
       "desc": "Slim metallic multi-port USB hub with an integrated dual USB-C / USB-A cable for laptops and workspaces.",
       "photo": "images/7portss.png"
     },
     {
+      "sku": "SD-01",
+      "category": "memory-cards-micro-sd",
+      "name": "MicroSD & Memory Card Options",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Storage memory cards and microSD options available by inquiry for capacity, speed class, and volume.",
+      "photo": ""
+    },
+    {
       "sku": "PB-01",
       "category": "power-banks",
-      "name": "Magnetic Wireless Battery Pack",      
+      "name": "Magnetic Wireless Battery Pack",
       "retail_price": "$7.75",
-      "price": "In Stock · Retail & Wholesale",      
+      "price": "In Stock · Retail & Wholesale",
       "buy_url": "https://coconuttradeinc.square.site/product/magnetic-power-bank-5000mah-r-/MYJHGPJM6WV7SCI5JVD7YHKV?cs=true&cst=custom",
       "desc": "Slim white magnetic battery pack for convenient everyday charging.",
       "photo": "images/pb1.png"
@@ -175,9 +203,9 @@
     {
       "sku": "CH-01",
       "category": "chargers",
-      "name": "Compact White Wall Charger Adapter",      
+      "name": "Compact White Wall Charger Adapter",
       "retail_price": "$4.75",
-      "price": "In Stock · Retail & Wholesale",      
+      "price": "In Stock · Retail & Wholesale",
       "buy_url": "https://coconuttradeinc.square.site/product/20w-usb-c-fast-charger-r-/EQBDF3U5QQXV755RFVWKODQC?cs=true&cst=custom",
       "desc": "Compact white AC wall charger with two-prong plug for everyday device charging.",
       "photo": "images/pw1.png"
@@ -185,9 +213,9 @@
     {
       "sku": "CH-02",
       "category": "chargers",
-      "name": "48W Multi-Port USB & PD Fast Charger",      
+      "name": "48W Multi-Port USB & PD Fast Charger",
       "retail_price": "$6.50",
-      "price": "In Stock · Retail & Wholesale",      
+      "price": "In Stock · Retail & Wholesale",
       "buy_url": "https://coconuttradeinc.square.site/product/48w-5-port-fast-charger-r-/FSQQOIV3LYGCVR66NSBM77ZC?cs=true&cst=custom",
       "desc": "White multi-port wall charger featuring Quick Charge 48W styling, a PD18W port, and multiple USB ports for daily charging.",
       "photo": "images/pw2.png"
@@ -227,9 +255,9 @@
     {
       "sku": "PS-01",
       "category": "phone-stands",
-      "name": "Foldable Dual-Hinge Aluminum Phone Stand",      
+      "name": "Foldable Dual-Hinge Aluminum Phone Stand",
       "retail_price": "$6.50",
-      "price": "In Stock · Retail & Wholesale",      
+      "price": "In Stock · Retail & Wholesale",
       "buy_url": "https://coconuttradeinc.square.site/product/foldable-aluminum-stand-r-/J5ED6EOMSVKX2KNZUJMG7QYB?cs=true&cst=custom",
       "desc": "Matte black foldable desktop phone stand with dual-hinge angle adjustment and anti-slip pads.",
       "photo": "images/ps2.png"
@@ -237,9 +265,9 @@
     {
       "sku": "PS-02",
       "category": "phone-stands",
-      "name": "Adjustable Height Desktop Phone Stand",      
+      "name": "Adjustable Height Desktop Phone Stand",
       "retail_price": "$3.90",
-      "price": "In Stock · Retail & Wholesale", 
+      "price": "In Stock · Retail & Wholesale",
       "buy_url": "https://coconuttradeinc.square.site/product/foldable-desktop-stand-r-/OYKFGBLHSGQHK75OCGERKPMB?cs=true&cst=custom",
       "desc": "White desktop phone stand with a textured non-slip back pad and adjustable telescopic support arm.",
       "photo": "images/ps1.png"
@@ -247,9 +275,9 @@
     {
       "sku": "LL-01",
       "category": "led-light",
-      "name": "Slim Under-Cabinet Wireless LED Light Bar",      
+      "name": "Slim Under-Cabinet Wireless LED Light Bar",
       "retail_price": "$4.00",
-      "price": "In Stock · Retail & Wholesale",      
+      "price": "In Stock · Retail & Wholesale",
       "buy_url": "https://coconuttradeinc.square.site/product/motion-sensor-light-r-/ZACZDNYIPOS7WCRE6XB5CDFZ?cs=true&cst=custom",
       "desc": "Slim wireless LED light bar with sensor control and magnetic mounting for shelves, cabinets, and indoor spaces.",
       "photo": "images/led1.png"
