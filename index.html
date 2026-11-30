@@ -33,9 +33,9 @@
       position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.95);
       backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
     }
-    .nav { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .nav { min-height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .wordmark {
-      font-size: clamp(30px, 3.6vw, 36px);
+      font-size: clamp(33px, 4vw, 40px);
       font-weight: 800;
       letter-spacing: -.75px;
       white-space: nowrap;
@@ -283,7 +283,7 @@
     @media (max-width: 760px) {
       .wrap { width: min(100% - 36px, var(--max)); }
       .nav { min-height: 68px; }
-      .wordmark { font-size: 26px; }
+      .wordmark { font-size: 28px; }
       .menu-btn { display: block; }
       .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 18px 22px 22px; background: white; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 16px; font-size: 16px; }
       .nav-links.open { display: flex; }
