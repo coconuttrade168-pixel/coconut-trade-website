@@ -98,19 +98,22 @@
 
     /* 通用区块 */
     section { padding: 78px 0; }
-    .section-head { max-width: 680px; margin-bottom: 32px; }
-    .section-copy { color: var(--muted); font-size: 15.5px; margin: 0; line-height: 1.7; }
+    .section-head { max-width: 820px; margin-bottom: 32px; }
+    .section-copy { color: var(--muted); font-size: 15.5px; margin: 0; line-height: 1.7; max-width: 680px; }
 
-    /* 目录顶部供货与报价简洁说明 */
+    /* 目录顶部供货与报价说明（两行排版） */
     .availability-note {
       margin-top: 16px;
-      padding: 12px 16px;
+      padding: 13px 16px;
       background: var(--pale);
       border-left: 3px solid var(--green);
       border-radius: 5px;
       font-size: 14px;
-      line-height: 1.6;
+      line-height: 1.65;
       color: var(--muted);
+    }
+    .availability-note > div + div {
+      margin-top: 4px;
     }
     .availability-note strong {
       color: var(--ink);
@@ -354,7 +357,8 @@
           <h2>Browse by Category</h2>
           <p class="section-copy">Select a product category below to view available models, photos, and inquiry details.</p>
           <div class="availability-note">
-            <strong>Availability Guide:</strong> <strong>In Stock</strong> items are available for prompt order inquiry and fulfillment. <strong>Quote Only</strong> items require an inquiry—pricing and lead times depend on order quantity, specs, and sourcing availability.
+            <div><strong>In Stock:</strong> Ready for prompt order inquiry and fulfillment.</div>
+            <div><strong>Quote Only:</strong> Pricing and lead times depend on order quantity, specs, and sourcing availability—please inquire.</div>
           </div>
         </div>
 
