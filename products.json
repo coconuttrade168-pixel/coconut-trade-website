@@ -139,7 +139,8 @@
       "category": "usb-hubs",
       "name": "Aluminum Multi-Port Hub & Card Reader",
       "retail_price": "$8.25",
-      "price": "In Stock · Retail & Wholesale",
+      "price": "In Stock · Retail & Wholesale"    
+      "buy_url": "https://coconuttradeinc.square.site/product/8-in-1-usb-c-hub-r-/HAVYQCYSV5H4J3Z6TU2C5GTT?cs=true&cst=custom",
       "desc": "Silver aluminum hub with USB ports, card slots, and a dual USB-C / USB-A connector cable for everyday expansion.",
       "photo": "images/8portsss.png"
     },
@@ -148,7 +149,8 @@
       "category": "usb-hubs",
       "name": "Slim Multi-Port USB Hub",
       "retail_price": "$6.25",
-      "price": "In Stock · Retail & Wholesale",
+      "price": "In Stock · Retail & Wholesale",      
+      "buy_url": "https://coconuttradeinc.square.site/product/7-port-usb-hub-r-/5MA36YL7PEOYCTDHY73P46SE?si=true",
       "desc": "Slim metallic multi-port USB hub with an integrated dual USB-C / USB-A cable for laptops and workspaces.",
       "photo": "images/7portss.png"
     },
