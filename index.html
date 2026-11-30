@@ -101,7 +101,7 @@
     .section-head { max-width: 820px; margin-bottom: 32px; }
     .section-copy { color: var(--muted); font-size: 15.5px; margin: 0; line-height: 1.7; max-width: 680px; }
 
-    /* 目录顶部供货与报价说明（两行排版） */
+    /* 目录顶部供货与定价说明 */
     .availability-note {
       margin-top: 16px;
       padding: 13px 16px;
@@ -194,8 +194,8 @@
     .product-title { margin: 0 0 8px; font-size: 17.5px; line-height: 1.35; }
     .product-desc { margin: 0 0 14px; color: var(--muted); font-size: 14.5px; line-height: 1.6; }
 
-    /* 库存与报价状态颜色区分 */
-    .status-wrap { margin-bottom: 16px; }
+    /* 库存与报价状态颜色区分 + Retail Price 展示 */
+    .status-wrap { margin-bottom: 12px; }
     .status-badge {
       display: inline-block;
       font-size: 13px;
@@ -218,6 +218,23 @@
       background: var(--pale);
       color: var(--ink);
       border: 1px solid var(--line);
+    }
+    .retail-price-box {
+      margin-bottom: 16px;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+    .retail-price-value {
+      font-size: 16px;
+      font-weight: 750;
+      color: var(--ink);
+    }
+    .retail-price-note {
+      display: block;
+      margin-top: 2px;
+      font-size: 12px;
+      color: var(--muted);
     }
 
     .product-foot {
@@ -359,6 +376,7 @@
           <div class="availability-note">
             <div><strong>In Stock:</strong> Ready for prompt order inquiry and fulfillment.</div>
             <div><strong>Quote Only:</strong> Pricing and lead times depend on order quantity, specs, and sourcing availability—please inquire.</div>
+            <div><strong>Retail Price Note:</strong> Listed retail prices reflect the item price only and do not include shipping (if applicable) or sales tax.</div>
           </div>
         </div>
 
@@ -708,6 +726,16 @@
         .replace(/"/g, "&quot;");
     }
 
+    function formatRetailPrice(val) {
+      if (val === undefined || val === null) return "";
+      const str = String(val).trim();
+      if (!str) return "";
+      if (/^\d+(\.\d+)?$/.test(str)) {
+        return "$" + Number(str).toFixed(2).replace(/\.00$/, "");
+      }
+      return str;
+    }
+
     function getStatusStyle(priceText) {
       const raw = String(priceText || "").trim();
       const lower = raw.toLowerCase();
@@ -779,6 +807,10 @@
                 const priceHtml = item.price
                   ? `<div class="status-wrap"><span class="status-badge ${statusInfo.badgeClass}">${escapeHtml(item.price)}</span></div>`
                   : "";
+                const formattedRetail = formatRetailPrice(item.retail_price);
+                const retailHtml = formattedRetail
+                  ? `<div class="retail-price-box">Retail Price: <span class="retail-price-value">${escapeHtml(formattedRetail)}</span><span class="retail-price-note">Item price only; excludes shipping (if applicable) &amp; tax.</span></div>`
+                  : "";
 
                 return `
                   <article class="product-card">
@@ -788,6 +820,7 @@
                       <h3 class="product-title">${escapeHtml(item.name)}</h3>
                       <p class="product-desc">${escapeHtml(item.desc || "")}</p>
                       ${priceHtml}
+                      ${retailHtml}
                       <div class="product-foot">
                         <a class="card-link" href="#contact" data-inquiry="${escapeHtml(item.name)}">${statusInfo.ctaLabel}</a>
                       </div>
