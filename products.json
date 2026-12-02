@@ -151,12 +151,28 @@
       "photo": "images/w1.png"
     },
     {
-      "sku": "SP-01",
+      "sku": "BS-01",
       "category": "bluetooth-speakers",
-      "name": "Portable Wireless Bluetooth Speaker",
+      "name": "Compact LED Ring Portable Bluetooth Speaker",
       "price": "Quote Only · Bulk & Sourcing",
-      "desc": "Compact wireless Bluetooth speaker for everyday music at home, on your desk, or on the go.",
-      "photo": ""
+      "desc": "Compact square portable Bluetooth speaker with colorful LED ring lighting, top carry strap, and multi-color options.",
+      "photo": "images/x922.jpg"
+    },
+    {
+      "sku": "BS-02",
+      "category": "bluetooth-speakers",
+      "name": "Round RGB Light Portable Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Round portable Bluetooth speaker with RGB front mesh lighting, top control buttons, and braided carry loop.",
+      "photo": "images/x811.jpg"
+    },
+    {
+      "sku": "BS-03",
+      "category": "bluetooth-speakers",
+      "name": "Octagonal LED Circuit-Style Portable Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Octagonal portable Bluetooth speaker with illuminated circuit-style front panel, side control buttons, and carry strap.",
+      "photo": "images/x19.jpg"
     },
     {
       "sku": "HB-01",
