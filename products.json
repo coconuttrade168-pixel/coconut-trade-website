@@ -207,6 +207,46 @@
       "photo": "images/x521.png"
     },
     {
+      "sku": "BS-08",
+      "category": "bluetooth-speakers",
+      "name": "Square LED Bluetooth Speaker with Top Phone Slot",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact square portable Bluetooth speaker with colorful LED front lighting, built-in top phone holder groove, rear USB/TF card ports, and carry strap.",
+      "photo": "images/s11.png"
+    },
+    {
+      "sku": "BS-09",
+      "category": "bluetooth-speakers",
+      "name": "Retro Camera-Style Portable Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Playful camera-shaped portable Bluetooth speaker with lens-style front speaker grille, top buttons, rear ports, and carry strap.",
+      "photo": "images/x603.png"
+    },
+    {
+      "sku": "BS-10",
+      "category": "bluetooth-speakers",
+      "name": "Compact Mesh Portable Bluetooth Speaker with Phone Stand",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Portable rectangular mesh Bluetooth speaker featuring a built-in top phone stand slot, top control buttons, and side carry strap.",
+      "photo": "images/x511.png"
+    },
+    {
+      "sku": "BS-11",
+      "category": "bluetooth-speakers",
+      "name": "Vertical RGB Mesh Portable Bluetooth Speaker with Phone Slot",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Upright rounded-edge portable Bluetooth speaker with full-front RGB mesh glow, top phone holder groove, and braided carry loop.",
+      "photo": "images/x913.png"
+    },
+    {
+      "sku": "BS-12",
+      "category": "bluetooth-speakers",
+      "name": "Tower LED Ring Portable Bluetooth Speaker with Phone Stand",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Vertical portable Bluetooth speaker with glowing LED ring grille, foldable top phone holder tabs, and top control buttons.",
+      "photo": "images/x912.png"
+    },
+    {
       "sku": "HB-01",
       "category": "usb-hubs",
       "name": "7-Port USB 3.0 Hub with Individual Switches",
