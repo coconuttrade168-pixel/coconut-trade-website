@@ -175,6 +175,38 @@
       "photo": "images/x19.png"
     },
     {
+      "sku": "BS-04",
+      "category": "bluetooth-speakers",
+      "name": "Mini Cube RGB Ring Portable Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact cube portable Bluetooth speaker with colorful RGB ring light, top control bar, and carry loop.",
+      "photo": "images/x911.png"
+    },
+    {
+      "sku": "BS-05",
+      "category": "bluetooth-speakers",
+      "name": "Sports Car Design Wireless Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Sleek sports car-shaped wireless Bluetooth speaker available in multiple colors for desktop display and everyday audio.",
+      "photo": "images/x701.png"
+    },
+    {
+      "sku": "BS-06",
+      "category": "bluetooth-speakers",
+      "name": "Oval Mesh Portable Wireless Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Rounded oval portable Bluetooth speaker with dual-driver front grille, top controls, and braided carry strap.",
+      "photo": "images/x528.png"
+    },
+    {
+      "sku": "BS-07",
+      "category": "bluetooth-speakers",
+      "name": "Classic Rectangular Mesh Portable Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact rectangular portable Bluetooth speaker with woven mesh front, top control buttons, and side carry strap.",
+      "photo": "images/x521.png"
+    },
+    {
       "sku": "HB-01",
       "category": "usb-hubs",
       "name": "7-Port USB 3.0 Hub with Individual Switches",
