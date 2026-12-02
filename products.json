@@ -28,7 +28,7 @@
       "slug": "bluetooth-speakers",
       "name": "Bluetooth Speakers",
       "desc": "Portable Bluetooth speakers for everyday music, desk setups, and on-the-go audio.",
-      "cover": "images/speaker.jpeg"
+      "cover": "images/bs.jpeg"
     },
     {
       "slug": "usb-hubs",
@@ -40,7 +40,7 @@
       "slug": "data-storage",
       "name": "Data Storage",
       "desc": "Memory cards, microSD cards, and everyday storage accessories for cameras, phones, and devices.",
-      "cover": "images/sdcard.jpeg"
+      "cover": "images/sdm.jpeg"
     },
     {
       "slug": "power-banks",
@@ -70,7 +70,7 @@
       "slug": "screen-protectors",
       "name": "Screen Protectors",
       "desc": "Screen protectors for everyday display scratch and impact protection.",
-      "cover": "images/screenprotector.jpeg"
+      "cover": "images/sp.jpeg"
     },
     {
       "slug": "phone-stands",
