@@ -247,6 +247,22 @@
       "photo": "images/x912.png"
     },
     {
+      "sku": "BS-13",
+      "category": "bluetooth-speakers",
+      "name": "Rounded-Square LED Glow Portable Bluetooth Speaker with Phone Slot",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact rounded-square portable Bluetooth speaker with translucent glowing front frame, top phone holder groove, and orange carry loop.",
+      "photo": "images/x16.png"
+    },
+    {
+      "sku": "BS-14",
+      "category": "bluetooth-speakers",
+      "name": "Metallic Round Portable Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Slim round metallic-finish portable Bluetooth speaker with central perforated grille, side control buttons, and orange carry strap.",
+      "photo": "images/x13.png"
+    },
+    {
       "sku": "HB-01",
       "category": "usb-hubs",
       "name": "7-Port USB 3.0 Hub with Individual Switches",
