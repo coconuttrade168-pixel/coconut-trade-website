@@ -58,7 +58,7 @@
       "slug": "power-strips",
       "name": "Power Strips",
       "desc": "Power strips and multi-outlet charging stations with USB ports for home, office, and travel.",
-      "cover": "images/ps.jpeg"
+      "cover": "images/powerstrip.jpeg"
     },
     {
       "slug": "cables",
@@ -399,6 +399,46 @@
       "price": "Quote Only · Bulk & Sourcing",
       "desc": "Compact white desktop power strip featuring 4 AC outlets, 1 USB-C port, 2 fast-charge USB-A ports, and a master power switch with LED indicator.",
       "photo": "images/ps_strip1.png"
+    },
+    {
+      "sku": "PST-02",
+      "category": "power-strips",
+      "name": "Compact 4-Outlet Power Strip with USB-C & Dual USB-A Ports",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact white power strip with 2 front and 2 bottom AC outlets, 1 USB-C port, 2 USB-A ports, red indicator LED, and power switch.",
+      "photo": "images/m02.png"
+    },
+    {
+      "sku": "PST-03",
+      "category": "power-strips",
+      "name": "10-Outlet Vertical Tower Strip with Dual USB-C & Dual USB-A Ports",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Slim white vertical power strip featuring 5 front and 5 side AC outlets, 2 USB-C ports, 2 USB-A ports, indicator LED, and power switch.",
+      "photo": "images/m05.png"
+    },
+    {
+      "sku": "PST-04",
+      "category": "power-strips",
+      "name": "8-Outlet Vertical Power Strip with Dual USB-C & Dual USB-A Ports",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Slim white vertical power strip featuring 4 front and 4 side AC outlets, 2 USB-C ports, 2 USB-A ports, indicator LED, and power switch.",
+      "photo": "images/m04.png"
+    },
+    {
+      "sku": "PST-05",
+      "category": "power-strips",
+      "name": "6-Outlet Vertical Power Strip with Dual USB-C & Dual USB-A Ports",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Slim white vertical power strip featuring 3 front and 3 side AC outlets, 2 USB-C ports, 2 USB-A ports, indicator LED, and power switch.",
+      "photo": "images/m03.png"
+    },
+    {
+      "sku": "PST-06",
+      "category": "power-strips",
+      "name": "4-Outlet Vertical Power Strip with Dual USB-C & Dual USB-A Ports",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Slim white vertical power strip featuring 2 front and 2 side AC outlets, 2 USB-C ports, 2 USB-A ports, indicator LED, and power switch.",
+      "photo": "images/m01.png"
     },
     {
       "sku": "CB-01",
