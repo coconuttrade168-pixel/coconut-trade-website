@@ -263,6 +263,62 @@
       "photo": "images/x13.png"
     },
     {
+      "sku": "BS-15",
+      "category": "bluetooth-speakers",
+      "name": "Mini Cube Mesh Portable Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact cube portable Bluetooth speaker with black front grille, top control buttons, rear ports, and orange carry loop.",
+      "photo": "images/x319.png"
+    },
+    {
+      "sku": "BS-16",
+      "category": "bluetooth-speakers",
+      "name": "Rugged Octagonal Corner Portable Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact square portable Bluetooth speaker with reinforced corner frame, mesh grille, top buttons, and orange carry strap.",
+      "photo": "images/x318.png"
+    },
+    {
+      "sku": "BS-17",
+      "category": "bluetooth-speakers",
+      "name": "Puck-Style Round Portable Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact round disc-shaped portable Bluetooth speaker with glossy finish, front mesh grille, and orange strap.",
+      "photo": "images/x316.png"
+    },
+    {
+      "sku": "BS-18",
+      "category": "bluetooth-speakers",
+      "name": "Rounded-Edge Portable Mesh Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact rounded-square portable Bluetooth speaker with black acoustic mesh, side control buttons, and orange carry strap.",
+      "photo": "images/x315.png"
+    },
+    {
+      "sku": "BS-19",
+      "category": "bluetooth-speakers",
+      "name": "Hexagonal Mesh Portable Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact hexagonal portable Bluetooth speaker with black front mesh grille, top control buttons, and orange carry loop.",
+      "photo": "images/x313.png"
+    },
+    {
+      "sku": "BS-20",
+      "category": "bluetooth-speakers",
+      "name": "Cushion-Square Portable Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact pillow-square portable Bluetooth speaker with black front grille, top buttons, and orange carry strap.",
+      "photo": "images/x312.png"
+    },
+    {
+      "sku": "BS-21",
+      "category": "bluetooth-speakers",
+      "name": "Slim Rectangular Portable Bluetooth Speaker",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact rectangular portable Bluetooth speaker with black mesh front, rear USB/TF card ports, and orange carry strap.",
+      "photo": "images/x311.png"
+    },
+    {
       "sku": "HB-01",
       "category": "usb-hubs",
       "name": "7-Port USB 3.0 Hub with Individual Switches",
