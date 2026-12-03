@@ -55,6 +55,12 @@
       "cover": "images/charger.jpeg"
     },
     {
+      "slug": "power-strips",
+      "name": "Power Strips",
+      "desc": "Power strips and multi-outlet charging stations with USB ports for home, office, and travel.",
+      "cover": "images/ps.jpeg"
+    },
+    {
       "slug": "cables",
       "name": "Cables",
       "desc": "Charging and data cables for everyday device connections.",
@@ -385,6 +391,14 @@
       "buy_url": "https://coconuttradeinc.square.site/product/48w-5-port-fast-charger-r-/FSQQOIV3LYGCVR66NSBM77ZC?cs=true&cst=custom",
       "desc": "White multi-port wall charger featuring Quick Charge 48W styling, a PD18W port, and multiple USB ports for daily charging.",
       "photo": "images/pw2.png"
+    },
+    {
+      "sku": "PST-01",
+      "category": "power-strips",
+      "name": "4-Outlet Desktop Power Strip with USB-C & Dual USB-A Ports",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact white desktop power strip featuring 4 AC outlets, 1 USB-C port, 2 fast-charge USB-A ports, and a master power switch with LED indicator.",
+      "photo": "images/ps_strip1.png"
     },
     {
       "sku": "CB-01",
