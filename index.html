@@ -10,12 +10,25 @@
   <link rel="icon" type="image/jpeg" href="images/coconut512.jpeg">
   <link rel="apple-touch-icon" href="images/coconut512.jpeg">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Coconut Trade Inc",
-    "url": "https://coconuttrade168-pixel.github.io/coconut-trade-website/"
-  }
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Coconut Trade Inc",
+      "url": "https://coconuttrade168-pixel.github.io/coconut-trade-website/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Coconut Trade Inc",
+      "url": "https://coconuttrade168-pixel.github.io/coconut-trade-website/",
+      "logo": "https://coconuttrade168-pixel.github.io/coconut-trade-website/images/coconut512.jpeg",
+      "sameAs": [
+        "https://x.com/coconuttrade168",
+        "https://www.facebook.com/profile.php?id=61578100853695"
+      ]
+    }
+  ]
   </script>
   <style>
     :root {
@@ -388,6 +401,7 @@
     }
     .contact-info-box p:last-child { margin-bottom: 0; }
     .contact-info-box a { color: var(--green-dark); font-weight: 500; }
+    .contact-info-box a:hover { text-decoration: underline; }
     .contact-card {
       background: white; border: 1px solid #dce3dd; border-radius: 7px; padding: 24px 26px;
     }
@@ -404,10 +418,21 @@
 
     /* Footer */
     footer { padding: 32px 0; border-top: 1px solid var(--line); }
-    .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
     .footer-wordmark { font-size: 24px; font-weight: 750; letter-spacing: -.5px; }
     .footer-small { color: var(--muted); font-size: 12.5px; }
-    .footer-links { display: flex; gap: 20px; color: #536057; font-size: 14px; }
+    .footer-links { display: flex; align-items: center; gap: 20px; color: #536057; font-size: 14px; }
+    .social-links { display: flex; align-items: center; gap: 10px; }
+    .social-link {
+      width: 34px; height: 34px; border-radius: 6px; border: 1px solid var(--line);
+      background: var(--white); color: #4a574f;
+      display: inline-flex; align-items: center; justify-content: center;
+      transition: border-color .2s ease, color .2s ease, background-color .2s ease;
+    }
+    .social-link:hover {
+      border-color: var(--green); color: var(--green); background: var(--pale);
+    }
+    .social-link svg { width: 16px; height: 16px; fill: currentColor; display: block; }
 
     @media (max-width: 960px) {
       .category-grid { grid-template-columns: 1fr; }
@@ -553,6 +578,7 @@
             <p>1073 East 15th Street, Brooklyn, NY 11230</p>
             <p>Phone: <a href="tel:646-879-0150">646-879-0150</a></p>
             <p>Email: <a href="mailto:coconuttrade168@gmail.com">coconuttrade168@gmail.com</a></p>
+            <p>Social: <a href="https://www.facebook.com/profile.php?id=61578100853695" target="_blank" rel="noopener noreferrer">Facebook</a> · <a href="https://x.com/coconuttrade168" target="_blank" rel="noopener noreferrer">X (Twitter)</a></p>
             <p>Operation Hours: Mon–Fri, 9:00 AM – 5:00 PM EST</p>
             <p>Typical response within 1 business day.</p>
           </div>
@@ -587,6 +613,14 @@
       </div>
       <div class="footer-links">
         <a href="#about">About</a><a href="#products">Products</a><a href="#wholesale">Wholesale</a><a href="#contact">Contact</a>
+      </div>
+      <div class="social-links" aria-label="Official social media accounts">
+        <a class="social-link" href="https://www.facebook.com/profile.php?id=61578100853695" target="_blank" rel="noopener noreferrer" aria-label="Coconut Trade Inc on Facebook" title="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3z"/></svg>
+        </a>
+        <a class="social-link" href="https://x.com/coconuttrade168" target="_blank" rel="noopener noreferrer" aria-label="Coconut Trade Inc on X" title="X (Twitter)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
       </div>
       <div class="footer-small">© <span id="year"></span> Coconut Trade Inc — All rights reserved.</div>
     </div>
