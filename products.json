@@ -433,6 +433,22 @@
       "photo": "images/m01.png"
     },
     {
+      "sku": "PST-07",
+      "category": "power-strips",
+      "name": "6-Outlet Power Strip with Dual USB-C & Triple USB-A Ports",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Compact white power strip featuring 3 front and 3 side AC outlets, 2 USB-C ports, 3 USB-A ports, indicator LED, and power switch.",
+      "photo": "images/m6.png"
+    },
+    {
+      "sku": "PST-08",
+      "category": "power-strips",
+      "name": "12-Outlet Vertical Power Strip with Dual USB-C & Quad USB-A Ports",
+      "price": "Quote Only · Bulk & Sourcing",
+      "desc": "Slim white vertical power strip featuring 8 front and 4 side AC outlets, 2 USB-C ports, 4 USB-A ports, indicator LED, and power switch.",
+      "photo": "images/m8.png"
+    },
+    {
       "sku": "CB-01",
       "category": "cables",
       "name": "USB-C to Lightning Charging & Data Cable",
