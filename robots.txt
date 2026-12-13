@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://coconuttrade168-pixel.github.io/coconut-trade-website/sitemap.xml
